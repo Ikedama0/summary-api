@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:10:20",
+  "generated_at": "2027-01-01T05:44:37",
   "total_count": 275,
   "count": 50,
   "limit": 50,
@@ -186,21 +186,21 @@
     },
     {
       "rank": 21,
-      "id": "fbcfb1715ab31962",
-      "type": "youtube-summary",
-      "title": "【超速報】PHPの脆弱性 何が起こった？どう対応する？ネット歴史上ガチの大惨事が起こっている",
-      "date": "2026-10-22",
-      "playlist": "AI",
-      "url": "https://www.youtube.com/watch?v=UExqBIy4KOY"
-    },
-    {
-      "rank": 22,
       "id": "3538526d712620b8",
       "type": "youtube-summary",
       "title": "ADHDが劇的に楽になったAIエージェント活用術TOP5",
       "date": "2026-10-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=8qtGsfZgPn4"
+    },
+    {
+      "rank": 22,
+      "id": "fbcfb1715ab31962",
+      "type": "youtube-summary",
+      "title": "【超速報】PHPの脆弱性 何が起こった？どう対応する？ネット歴史上ガチの大惨事が起こっている",
+      "date": "2026-10-22",
+      "playlist": "AI",
+      "url": "https://www.youtube.com/watch?v=UExqBIy4KOY"
     },
     {
       "rank": 23,
