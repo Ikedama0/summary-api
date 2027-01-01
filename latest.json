@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:34:25",
+  "generated_at": "2027-01-01T20:45:11",
   "total_count": 453,
   "count": 453,
   "limit": 500,
@@ -12,7 +12,8 @@
       "date": "2026-12-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=rTdGQyrCe1k",
-      "added_at": "2027-01-01T10:45:22Z"
+      "added_at": "2027-01-01T10:45:22Z",
+      "playlist_index": 1
     },
     {
       "rank": 2,
@@ -22,7 +23,8 @@
       "date": "2026-12-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=odEXcAF0Ajo",
-      "added_at": "2027-01-01T10:47:55Z"
+      "added_at": "2027-01-01T10:47:55Z",
+      "playlist_index": 2
     },
     {
       "rank": 3,
@@ -32,7 +34,8 @@
       "date": "2026-12-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=lQyMkP03RgA",
-      "added_at": "2027-01-01T10:47:32Z"
+      "added_at": "2027-01-01T10:47:32Z",
+      "playlist_index": 4
     },
     {
       "rank": 4,
@@ -42,7 +45,8 @@
       "date": "2026-12-26",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=DrZiftT88sg",
-      "added_at": "2026-12-31T23:30:43.102377+00:00"
+      "added_at": "2026-12-31T23:30:43.102377+00:00",
+      "playlist_index": null
     },
     {
       "rank": 5,
@@ -52,7 +56,8 @@
       "date": "2026-12-26",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=DcqoHbSmhLg",
-      "added_at": "2026-12-31T23:30:55.017274+00:00"
+      "added_at": "2026-12-31T23:30:55.017274+00:00",
+      "playlist_index": null
     },
     {
       "rank": 6,
@@ -62,7 +67,8 @@
       "date": "2026-12-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=iZ7_Yi2SdxE",
-      "added_at": "2026-12-31T23:31:06.529984+00:00"
+      "added_at": "2026-12-31T23:31:06.529984+00:00",
+      "playlist_index": null
     },
     {
       "rank": 7,
@@ -72,7 +78,8 @@
       "date": "2026-12-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=brnpBiTyKq4",
-      "added_at": "2026-12-31T23:31:21.366774+00:00"
+      "added_at": "2026-12-31T23:31:21.366774+00:00",
+      "playlist_index": null
     },
     {
       "rank": 8,
@@ -82,7 +89,8 @@
       "date": "2026-12-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=cRDal9B7CdY",
-      "added_at": "2026-12-31T23:31:33.925960+00:00"
+      "added_at": "2026-12-31T23:31:33.925960+00:00",
+      "playlist_index": null
     },
     {
       "rank": 9,
@@ -92,7 +100,8 @@
       "date": "2026-12-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=jIUZhCUsOvg",
-      "added_at": "2026-12-11T13:10:38.835871+00:00"
+      "added_at": "2026-12-11T13:10:38.835871+00:00",
+      "playlist_index": null
     },
     {
       "rank": 10,
@@ -102,7 +111,8 @@
       "date": "2026-12-10",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=-ujEvjF_1Fo",
-      "added_at": "2026-12-11T13:11:04.437923+00:00"
+      "added_at": "2026-12-11T13:11:04.437923+00:00",
+      "playlist_index": null
     },
     {
       "rank": 11,
@@ -112,7 +122,8 @@
       "date": "2026-12-08",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=idH6a-YrulI",
-      "added_at": "2026-12-08T13:11:03.506112+00:00"
+      "added_at": "2026-12-08T13:11:03.506112+00:00",
+      "playlist_index": null
     },
     {
       "rank": 12,
@@ -122,7 +133,8 @@
       "date": "2026-12-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=a5dx2_6I1Fc",
-      "added_at": "2027-01-01T10:54:57Z"
+      "added_at": "2027-01-01T10:54:57Z",
+      "playlist_index": 11
     },
     {
       "rank": 13,
@@ -132,7 +144,8 @@
       "date": "2026-12-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=1OfZIMscjjs",
-      "added_at": "2027-01-01T10:55:24Z"
+      "added_at": "2027-01-01T10:55:24Z",
+      "playlist_index": 9
     },
     {
       "rank": 14,
@@ -142,7 +155,8 @@
       "date": "2026-12-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=rv1Usoi07vU",
-      "added_at": "2027-01-01T10:56:21Z"
+      "added_at": "2027-01-01T10:56:21Z",
+      "playlist_index": 10
     },
     {
       "rank": 15,
@@ -152,7 +166,8 @@
       "date": "2026-12-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ZgF5DjIhPqg",
-      "added_at": "2026-12-05T13:10:45.622118+00:00"
+      "added_at": "2026-12-05T13:10:45.622118+00:00",
+      "playlist_index": null
     },
     {
       "rank": 16,
@@ -162,7 +177,8 @@
       "date": "2026-12-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=17KlVSI9x9Y",
-      "added_at": "2026-12-10T22:10:31.423276+00:00"
+      "added_at": "2026-12-10T22:10:31.423276+00:00",
+      "playlist_index": null
     },
     {
       "rank": 17,
@@ -172,7 +188,8 @@
       "date": "2026-11-28",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=XChq91eh24M",
-      "added_at": "2026-12-01T13:10:41.392937+00:00"
+      "added_at": "2026-12-01T13:10:41.392937+00:00",
+      "playlist_index": null
     },
     {
       "rank": 18,
@@ -182,7 +199,8 @@
       "date": "2026-11-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Llr4SVd7VdA",
-      "added_at": "2027-01-01T10:57:07Z"
+      "added_at": "2027-01-01T10:57:07Z",
+      "playlist_index": 12
     },
     {
       "rank": 19,
@@ -192,7 +210,8 @@
       "date": "2026-11-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ll9hWDykAM0",
-      "added_at": "2026-11-27T13:10:52.585774+00:00"
+      "added_at": "2026-11-27T13:10:52.585774+00:00",
+      "playlist_index": null
     },
     {
       "rank": 20,
@@ -202,7 +221,8 @@
       "date": "2026-11-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=F7cmw-YhLNc",
-      "added_at": "2026-11-28T13:10:40.364170+00:00"
+      "added_at": "2026-11-28T13:10:40.364170+00:00",
+      "playlist_index": null
     },
     {
       "rank": 21,
@@ -212,7 +232,8 @@
       "date": "2026-11-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=DU155z-Wk1k",
-      "added_at": "2026-11-25T22:10:34.904559+00:00"
+      "added_at": "2026-11-25T22:10:34.904559+00:00",
+      "playlist_index": null
     },
     {
       "rank": 22,
@@ -222,7 +243,8 @@
       "date": "2026-11-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=aKLb2P51bEg",
-      "added_at": "2026-11-26T22:10:44.437318+00:00"
+      "added_at": "2026-11-26T22:10:44.437318+00:00",
+      "playlist_index": null
     },
     {
       "rank": 23,
@@ -232,7 +254,8 @@
       "date": "2026-11-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=OGqqtKyEfJc",
-      "added_at": "2026-11-25T22:11:19.423304+00:00"
+      "added_at": "2026-11-25T22:11:19.423304+00:00",
+      "playlist_index": null
     },
     {
       "rank": 24,
@@ -242,7 +265,8 @@
       "date": "2026-11-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=tLA0QC_BZpY",
-      "added_at": "2026-11-23T22:10:55.940634+00:00"
+      "added_at": "2026-11-23T22:10:55.940634+00:00",
+      "playlist_index": null
     },
     {
       "rank": 25,
@@ -252,7 +276,8 @@
       "date": "2026-11-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=5UKQ1hC1OkU",
-      "added_at": "2026-11-23T13:11:06.617143+00:00"
+      "added_at": "2026-11-23T13:11:06.617143+00:00",
+      "playlist_index": null
     },
     {
       "rank": 26,
@@ -262,7 +287,8 @@
       "date": "2026-11-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=5tIuVMVg9Tg",
-      "added_at": "2027-01-01T10:57:46Z"
+      "added_at": "2027-01-01T10:57:46Z",
+      "playlist_index": 13
     },
     {
       "rank": 27,
@@ -272,7 +298,8 @@
       "date": "2026-11-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=0VmJWrD8hj0",
-      "added_at": "2027-01-01T10:58:23Z"
+      "added_at": "2027-01-01T10:58:23Z",
+      "playlist_index": 14
     },
     {
       "rank": 28,
@@ -282,7 +309,8 @@
       "date": "2026-11-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ITdhEjButOY",
-      "added_at": "2026-11-03T13:12:19.310460+00:00"
+      "added_at": "2026-11-03T13:12:19.310460+00:00",
+      "playlist_index": null
     },
     {
       "rank": 29,
@@ -292,7 +320,8 @@
       "date": "2026-11-02",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=E7YxAFx3p9Y",
-      "added_at": "2026-11-08T13:10:57.833531+00:00"
+      "added_at": "2026-11-08T13:10:57.833531+00:00",
+      "playlist_index": null
     },
     {
       "rank": 30,
@@ -302,7 +331,8 @@
       "date": "2026-10-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=NNSP7Of7Dec",
-      "added_at": "2026-10-31T22:12:00.497553+00:00"
+      "added_at": "2026-10-31T22:12:00.497553+00:00",
+      "playlist_index": null
     },
     {
       "rank": 31,
@@ -312,7 +342,8 @@
       "date": "2026-10-28",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=dYrWbWjESP0",
-      "added_at": "2026-11-08T13:11:33.314721+00:00"
+      "added_at": "2026-11-08T13:11:33.314721+00:00",
+      "playlist_index": null
     },
     {
       "rank": 32,
@@ -322,7 +353,8 @@
       "date": "2026-10-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Sl1EQw5wwKc",
-      "added_at": "2026-10-27T13:12:13.591069+00:00"
+      "added_at": "2026-10-27T13:12:13.591069+00:00",
+      "playlist_index": null
     },
     {
       "rank": 33,
@@ -332,7 +364,8 @@
       "date": "2026-10-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=KdPsOlUnq3o",
-      "added_at": "2027-01-01T10:59:27Z"
+      "added_at": "2027-01-01T10:59:27Z",
+      "playlist_index": 21
     },
     {
       "rank": 34,
@@ -342,7 +375,8 @@
       "date": "2026-10-24",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=pqtpzoSasPw",
-      "added_at": "2027-01-01T11:00:13Z"
+      "added_at": "2027-01-01T11:00:13Z",
+      "playlist_index": 22
     },
     {
       "rank": 35,
@@ -352,7 +386,8 @@
       "date": "2026-10-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=t-PtBrSF4QQ",
-      "added_at": "2027-01-01T11:01:25Z"
+      "added_at": "2027-01-01T11:01:25Z",
+      "playlist_index": 5
     },
     {
       "rank": 36,
@@ -362,7 +397,8 @@
       "date": "2026-10-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=8qtGsfZgPn4",
-      "added_at": "2027-01-01T11:00:58Z"
+      "added_at": "2027-01-01T11:00:58Z",
+      "playlist_index": 16
     },
     {
       "rank": 37,
@@ -372,7 +408,8 @@
       "date": "2026-10-22",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=UExqBIy4KOY",
-      "added_at": "2026-10-25T13:12:20.692047+00:00"
+      "added_at": "2026-10-25T13:12:20.692047+00:00",
+      "playlist_index": null
     },
     {
       "rank": 38,
@@ -382,7 +419,8 @@
       "date": "2026-10-18",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=NEix_6HppNc",
-      "added_at": "2027-01-01T11:02:02Z"
+      "added_at": "2027-01-01T11:02:02Z",
+      "playlist_index": 20
     },
     {
       "rank": 39,
@@ -392,7 +430,8 @@
       "date": "2026-10-16",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=sbwV3ZlAaHk",
-      "added_at": "2027-01-01T11:02:39Z"
+      "added_at": "2027-01-01T11:02:39Z",
+      "playlist_index": 27
     },
     {
       "rank": 40,
@@ -402,7 +441,8 @@
       "date": "2026-10-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=NCQZiT0e59g",
-      "added_at": "2026-10-13T13:12:24.630956+00:00"
+      "added_at": "2026-10-13T13:12:24.630956+00:00",
+      "playlist_index": null
     },
     {
       "rank": 41,
@@ -412,7 +452,8 @@
       "date": "2026-10-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=XHn9ociFQGs",
-      "added_at": "2027-01-01T11:03:16Z"
+      "added_at": "2027-01-01T11:03:16Z",
+      "playlist_index": 31
     },
     {
       "rank": 42,
@@ -422,7 +463,8 @@
       "date": "2026-10-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=L-joZaLC5RI",
-      "added_at": "2027-01-01T11:04:01Z"
+      "added_at": "2027-01-01T11:04:01Z",
+      "playlist_index": 8
     },
     {
       "rank": 43,
@@ -432,7 +474,8 @@
       "date": "2026-09-23",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=JjKQjOGB6aw",
-      "added_at": "2027-01-01T11:04:38Z"
+      "added_at": "2027-01-01T11:04:38Z",
+      "playlist_index": 17
     },
     {
       "rank": 44,
@@ -442,7 +485,8 @@
       "date": "2026-09-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Nb7AVP6V8SY",
-      "added_at": "2027-01-01T11:05:10Z"
+      "added_at": "2027-01-01T11:05:10Z",
+      "playlist_index": 36
     },
     {
       "rank": 45,
@@ -452,7 +496,8 @@
       "date": "2026-09-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=XrFqJjEeTYw",
-      "added_at": "2027-01-01T11:05:45Z"
+      "added_at": "2027-01-01T11:05:45Z",
+      "playlist_index": 44
     },
     {
       "rank": 46,
@@ -462,7 +507,8 @@
       "date": "2026-09-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=pQjX0UDM3NA",
-      "added_at": "2027-01-01T11:06:41Z"
+      "added_at": "2027-01-01T11:06:41Z",
+      "playlist_index": 43
     },
     {
       "rank": 47,
@@ -472,7 +518,8 @@
       "date": "2026-09-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=z5o3tCI81_Q",
-      "added_at": "2027-01-01T11:30:06Z"
+      "added_at": "2027-01-01T11:30:06Z",
+      "playlist_index": 40
     },
     {
       "rank": 48,
@@ -482,7 +529,8 @@
       "date": "2026-09-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ONj2AKU_IXo",
-      "added_at": "2027-01-01T11:29:15Z"
+      "added_at": "2027-01-01T11:29:15Z",
+      "playlist_index": 45
     },
     {
       "rank": 49,
@@ -492,7 +540,8 @@
       "date": "2026-09-07",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=u-vCXPpEvL4",
-      "added_at": "2027-01-01T11:07:55Z"
+      "added_at": "2027-01-01T11:07:55Z",
+      "playlist_index": 48
     },
     {
       "rank": 50,
@@ -502,7 +551,8 @@
       "date": "2026-09-07",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=0LFJxFwVGgk",
-      "added_at": "2027-01-01T11:30:47Z"
+      "added_at": "2027-01-01T11:30:47Z",
+      "playlist_index": 47
     },
     {
       "rank": 51,
@@ -512,7 +562,8 @@
       "date": "2026-09-06",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=uDToi3pN4tM",
-      "added_at": "2027-01-01T11:09:19Z"
+      "added_at": "2027-01-01T11:09:19Z",
+      "playlist_index": 28
     },
     {
       "rank": 52,
@@ -522,7 +573,8 @@
       "date": "2026-09-06",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=FZZgFMbcUSA",
-      "added_at": "2027-01-01T11:08:41Z"
+      "added_at": "2027-01-01T11:08:41Z",
+      "playlist_index": 46
     },
     {
       "rank": 53,
@@ -532,7 +584,8 @@
       "date": "2026-09-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Zn9XKfTkL7I",
-      "added_at": "2027-01-01T11:09:58Z"
+      "added_at": "2027-01-01T11:09:58Z",
+      "playlist_index": 35
     },
     {
       "rank": 54,
@@ -542,7 +595,8 @@
       "date": "2026-09-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=nCwbfGpdlP0",
-      "added_at": "2027-01-01T11:10:50Z"
+      "added_at": "2027-01-01T11:10:50Z",
+      "playlist_index": 37
     },
     {
       "rank": 55,
@@ -552,7 +606,8 @@
       "date": "2026-09-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=45UR5uTukOU",
-      "added_at": "2027-01-01T11:11:27Z"
+      "added_at": "2027-01-01T11:11:27Z",
+      "playlist_index": 49
     },
     {
       "rank": 56,
@@ -562,7 +617,8 @@
       "date": "2026-08-28",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=DY3_pVYfdyQ",
-      "added_at": "2027-01-01T11:12:14Z"
+      "added_at": "2027-01-01T11:12:14Z",
+      "playlist_index": 34
     },
     {
       "rank": 57,
@@ -572,7 +628,8 @@
       "date": "2026-08-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=iahxsJLPlaA",
-      "added_at": "2026-09-08T20:59:16.286872+00:00"
+      "added_at": "2026-09-08T20:59:16.286872+00:00",
+      "playlist_index": 53
     },
     {
       "rank": 58,
@@ -582,7 +639,8 @@
       "date": "2026-08-23",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=TD9aIJoBtm4",
-      "added_at": "2026-09-08T20:59:46.893408+00:00"
+      "added_at": "2026-09-08T20:59:46.893408+00:00",
+      "playlist_index": 54
     },
     {
       "rank": 59,
@@ -592,7 +650,8 @@
       "date": "2026-08-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=y32KJJK5wUY",
-      "added_at": "2027-01-01T11:12:58Z"
+      "added_at": "2027-01-01T11:12:58Z",
+      "playlist_index": 38
     },
     {
       "rank": 60,
@@ -602,7 +661,8 @@
       "date": "2026-08-21",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=C1wPa-Xz15c",
-      "added_at": "2026-09-11T03:52:02.864150+00:00"
+      "added_at": "2026-09-11T03:52:02.864150+00:00",
+      "playlist_index": 52
     },
     {
       "rank": 61,
@@ -612,7 +672,8 @@
       "date": "2026-08-16",
       "playlist": "",
       "url": "https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5962",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 62,
@@ -622,7 +683,8 @@
       "date": "2026-08-16",
       "playlist": "",
       "url": "https://x.com/usutaku_channel/status/2088144901456507116?s=20",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 63,
@@ -632,7 +694,8 @@
       "date": "2026-08-16",
       "playlist": "",
       "url": "https://x.com/keitowebai/status/2088148519609917861?s=20",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 64,
@@ -642,7 +705,8 @@
       "date": "2026-08-16",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2608-kwl-study-method-yir/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 65,
@@ -652,7 +716,8 @@
       "date": "2026-08-14",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=H9WxW-FPym4",
-      "added_at": "2026-08-15T13:12:26Z"
+      "added_at": "2026-08-15T13:12:26Z",
+      "playlist_index": 0
     },
     {
       "rank": 66,
@@ -662,7 +727,8 @@
       "date": "2026-08-14",
       "playlist": "",
       "url": "https://x.com/NoraX2026/status/2087720606888497517",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 67,
@@ -672,7 +738,8 @@
       "date": "2026-08-14",
       "playlist": "",
       "url": "https://x.com/kamikudaku_wani/status/2087841637825221059",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 68,
@@ -682,7 +749,8 @@
       "date": "2026-08-14",
       "playlist": "",
       "url": "https://x.com/OpenAI/status/2087996496088297746",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 69,
@@ -692,7 +760,8 @@
       "date": "2026-08-13",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=E0IdtBdRkNU",
-      "added_at": "2027-01-01T11:13:37Z"
+      "added_at": "2027-01-01T11:13:37Z",
+      "playlist_index": 51
     },
     {
       "rank": 70,
@@ -702,7 +771,8 @@
       "date": "2026-08-13",
       "playlist": "",
       "url": "https://x.com/AIEducationlabo/status/2087092697807180160",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 71,
@@ -712,7 +782,8 @@
       "date": "2026-08-13",
       "playlist": "",
       "url": "https://x.com/minami_freeup/status/2087652870208553440",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 72,
@@ -722,7 +793,8 @@
       "date": "2026-08-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=PHTtC32D4rY",
-      "added_at": "2026-08-12T22:12:10Z"
+      "added_at": "2026-08-12T22:12:10Z",
+      "playlist_index": 1
     },
     {
       "rank": 73,
@@ -732,7 +804,8 @@
       "date": "2026-08-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=r7ElCVIWavg",
-      "added_at": "2026-08-12T13:12:32Z"
+      "added_at": "2026-08-12T13:12:32Z",
+      "playlist_index": 4
     },
     {
       "rank": 74,
@@ -742,7 +815,8 @@
       "date": "2026-08-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=KYPBtcGBVS4",
-      "added_at": "2026-08-13T13:12:36Z"
+      "added_at": "2026-08-13T13:12:36Z",
+      "playlist_index": 3
     },
     {
       "rank": 75,
@@ -752,7 +826,8 @@
       "date": "2026-08-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=K3DwuE_9bps",
-      "added_at": "2026-08-11T13:12:57Z"
+      "added_at": "2026-08-11T13:12:57Z",
+      "playlist_index": 2
     },
     {
       "rank": 76,
@@ -762,7 +837,8 @@
       "date": "2026-08-11",
       "playlist": "",
       "url": "https://x.com/uchita_success/status/2086740830103146614?s=20",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 77,
@@ -772,7 +848,8 @@
       "date": "2026-08-10",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=m8nEJCZ8uNc",
-      "added_at": "2026-08-13T13:13:26Z"
+      "added_at": "2026-08-13T13:13:26Z",
+      "playlist_index": 5
     },
     {
       "rank": 78,
@@ -782,7 +859,8 @@
       "date": "2026-08-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=croyWFYNlg0",
-      "added_at": "2026-08-12T13:02:27Z"
+      "added_at": "2026-08-12T13:02:27Z",
+      "playlist_index": 56
     },
     {
       "rank": 79,
@@ -792,7 +870,8 @@
       "date": "2026-08-08",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=cehtaE2YCxc",
-      "added_at": "2026-08-08T22:12:04Z"
+      "added_at": "2026-08-08T22:12:04Z",
+      "playlist_index": 6
     },
     {
       "rank": 80,
@@ -802,7 +881,8 @@
       "date": "2026-08-07",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ZKIEEbx4200",
-      "added_at": "2026-08-07T13:12:54Z"
+      "added_at": "2026-08-07T13:12:54Z",
+      "playlist_index": 7
     },
     {
       "rank": 81,
@@ -812,7 +892,8 @@
       "date": "2026-08-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=rJiiPA5gXYo",
-      "added_at": "2026-08-07T13:14:17Z"
+      "added_at": "2026-08-07T13:14:17Z",
+      "playlist_index": 8
     },
     {
       "rank": 82,
@@ -822,7 +903,8 @@
       "date": "2026-08-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=KXDUvNggpgw",
-      "added_at": "2026-08-07T13:15:18Z"
+      "added_at": "2026-08-07T13:15:18Z",
+      "playlist_index": 9
     },
     {
       "rank": 83,
@@ -832,7 +914,8 @@
       "date": "2026-08-02",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=SmU2iFeO_lQ",
-      "added_at": "2026-08-03T00:00:00Z"
+      "added_at": "2026-08-03T00:00:00Z",
+      "playlist_index": 10
     },
     {
       "rank": 84,
@@ -842,7 +925,8 @@
       "date": "2026-08-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=umtCXdopQAM",
-      "added_at": "2026-08-07T13:16:44Z"
+      "added_at": "2026-08-07T13:16:44Z",
+      "playlist_index": 11
     },
     {
       "rank": 85,
@@ -852,7 +936,8 @@
       "date": "2026-08-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Zn7ZQgx3i2U",
-      "added_at": "2026-08-01T22:11:59Z"
+      "added_at": "2026-08-01T22:11:59Z",
+      "playlist_index": 12
     },
     {
       "rank": 86,
@@ -862,7 +947,8 @@
       "date": "2026-07-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=zARmWSzFxmo",
-      "added_at": "2026-07-31T13:12:31Z"
+      "added_at": "2026-07-31T13:12:31Z",
+      "playlist_index": 15
     },
     {
       "rank": 87,
@@ -872,7 +958,8 @@
       "date": "2026-07-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=mW-iJyt7Pq0",
-      "added_at": "2026-08-02T13:12:29Z"
+      "added_at": "2026-08-02T13:12:29Z",
+      "playlist_index": 13
     },
     {
       "rank": 88,
@@ -882,7 +969,8 @@
       "date": "2026-07-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=K6KX41tLH2s",
-      "added_at": "2026-08-01T13:12:17Z"
+      "added_at": "2026-08-01T13:12:17Z",
+      "playlist_index": 14
     },
     {
       "rank": 89,
@@ -892,7 +980,8 @@
       "date": "2026-07-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=GHFPYhIlYKg",
-      "added_at": "2026-07-31T22:12:06Z"
+      "added_at": "2026-07-31T22:12:06Z",
+      "playlist_index": 16
     },
     {
       "rank": 90,
@@ -902,7 +991,8 @@
       "date": "2026-07-29",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=BtuV9BG2Cds",
-      "added_at": "2026-07-30T13:12:39Z"
+      "added_at": "2026-07-30T13:12:39Z",
+      "playlist_index": 18
     },
     {
       "rank": 91,
@@ -912,7 +1002,8 @@
       "date": "2026-07-29",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=6UQEfJNsTUQ",
-      "added_at": "2026-07-29T13:12:23Z"
+      "added_at": "2026-07-29T13:12:23Z",
+      "playlist_index": 17
     },
     {
       "rank": 92,
@@ -922,7 +1013,8 @@
       "date": "2026-07-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=hCj-GqjRCBU",
-      "added_at": "2026-07-29T11:36:59Z"
+      "added_at": "2026-07-29T11:36:59Z",
+      "playlist_index": 19
     },
     {
       "rank": 93,
@@ -932,7 +1024,8 @@
       "date": "2026-07-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=6lKC-MBFmy4",
-      "added_at": "2027-01-01T11:14:15Z"
+      "added_at": "2027-01-01T11:14:15Z",
+      "playlist_index": 30
     },
     {
       "rank": 94,
@@ -942,7 +1035,8 @@
       "date": "2026-07-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=t1EtbULiF4Q",
-      "added_at": "2026-07-29T11:36:59Z"
+      "added_at": "2026-07-29T11:36:59Z",
+      "playlist_index": 21
     },
     {
       "rank": 95,
@@ -952,7 +1046,8 @@
       "date": "2026-07-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=RTMH7X8BNvg",
-      "added_at": "2026-07-29T11:36:59Z"
+      "added_at": "2026-07-29T11:36:59Z",
+      "playlist_index": 20
     },
     {
       "rank": 96,
@@ -962,7 +1057,8 @@
       "date": "2026-07-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=_gIkptDTi5Y",
-      "added_at": "2026-07-24T13:13:08Z"
+      "added_at": "2026-07-24T13:13:08Z",
+      "playlist_index": 22
     },
     {
       "rank": 97,
@@ -972,7 +1068,8 @@
       "date": "2026-07-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=GAa7tTPKZeI",
-      "added_at": "2026-07-24T22:12:04Z"
+      "added_at": "2026-07-24T22:12:04Z",
+      "playlist_index": 23
     },
     {
       "rank": 98,
@@ -982,7 +1079,8 @@
       "date": "2026-07-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=YHaVog3xsXY",
-      "added_at": "2026-07-21T22:12:12Z"
+      "added_at": "2026-07-21T22:12:12Z",
+      "playlist_index": 24
     },
     {
       "rank": 99,
@@ -992,7 +1090,8 @@
       "date": "2026-07-20",
       "playlist": "",
       "url": "https://www.asahi.com/sp/articles/ASV7F24QYV7FUTFL00SM.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 100,
@@ -1002,7 +1101,8 @@
       "date": "2026-07-20",
       "playlist": "",
       "url": "https://www.asahi.com/sp/articles/ASV7K5220V7KULFA03KM.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 101,
@@ -1012,7 +1112,8 @@
       "date": "2026-07-20",
       "playlist": "",
       "url": "https://www.sbbit.jp/document/24226",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 102,
@@ -1022,7 +1123,8 @@
       "date": "2026-07-20",
       "playlist": "",
       "url": "https://iphone-mania.jp/ios-603628/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 103,
@@ -1032,7 +1134,8 @@
       "date": "2026-07-18",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Wr39SldmgWg",
-      "added_at": "2026-07-20T13:12:36Z"
+      "added_at": "2026-07-20T13:12:36Z",
+      "playlist_index": 25
     },
     {
       "rank": 104,
@@ -1042,7 +1145,8 @@
       "date": "2026-07-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=WxnKQHmTPe4",
-      "added_at": "2026-07-22T13:12:37Z"
+      "added_at": "2026-07-22T13:12:37Z",
+      "playlist_index": 26
     },
     {
       "rank": 105,
@@ -1052,7 +1156,8 @@
       "date": "2026-07-16",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=md6TBXZ7wDk",
-      "added_at": "2027-01-01T11:14:59Z"
+      "added_at": "2027-01-01T11:14:59Z",
+      "playlist_index": 42
     },
     {
       "rank": 106,
@@ -1062,7 +1167,8 @@
       "date": "2026-07-16",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=lfVOtkMYbyA",
-      "added_at": "2026-07-21T22:13:04Z"
+      "added_at": "2026-07-21T22:13:04Z",
+      "playlist_index": 27
     },
     {
       "rank": 107,
@@ -1072,7 +1178,8 @@
       "date": "2026-07-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=89EoQOa2Fsg",
-      "added_at": "2027-01-01T11:15:44Z"
+      "added_at": "2027-01-01T11:15:44Z",
+      "playlist_index": 3
     },
     {
       "rank": 108,
@@ -1082,7 +1189,8 @@
       "date": "2026-07-14",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=XQn9bevPEM8",
-      "added_at": "2026-07-20T00:00:00Z"
+      "added_at": "2026-07-20T00:00:00Z",
+      "playlist_index": 28
     },
     {
       "rank": 109,
@@ -1092,7 +1200,8 @@
       "date": "2026-07-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=OOr-LSvWEt8",
-      "added_at": "2026-07-12T13:13:51Z"
+      "added_at": "2026-07-12T13:13:51Z",
+      "playlist_index": 29
     },
     {
       "rank": 110,
@@ -1102,7 +1211,8 @@
       "date": "2026-07-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=GQyf26j00xk",
-      "added_at": "2026-07-12T13:12:46Z"
+      "added_at": "2026-07-12T13:12:46Z",
+      "playlist_index": 30
     },
     {
       "rank": 111,
@@ -1112,7 +1222,8 @@
       "date": "2026-07-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Z_MJivBihoQ",
-      "added_at": "2026-07-11T13:02:01Z"
+      "added_at": "2026-07-11T13:02:01Z",
+      "playlist_index": 59
     },
     {
       "rank": 112,
@@ -1122,7 +1233,8 @@
       "date": "2026-07-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=BqNEqiSb2sU",
-      "added_at": "2026-07-12T13:02:41Z"
+      "added_at": "2026-07-12T13:02:41Z",
+      "playlist_index": 58
     },
     {
       "rank": 113,
@@ -1132,7 +1244,8 @@
       "date": "2026-07-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=yWvXdxA_8KQ",
-      "added_at": "2026-07-12T13:15:39Z"
+      "added_at": "2026-07-12T13:15:39Z",
+      "playlist_index": 31
     },
     {
       "rank": 114,
@@ -1142,7 +1255,8 @@
       "date": "2026-07-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=6W8Qyw8CeDw",
-      "added_at": "2026-07-12T13:14:48Z"
+      "added_at": "2026-07-12T13:14:48Z",
+      "playlist_index": 32
     },
     {
       "rank": 115,
@@ -1152,7 +1266,8 @@
       "date": "2026-07-10",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=RzE99_WzZog",
-      "added_at": "2026-07-11T13:13:39Z"
+      "added_at": "2026-07-11T13:13:39Z",
+      "playlist_index": 33
     },
     {
       "rank": 116,
@@ -1162,7 +1277,8 @@
       "date": "2026-07-10",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=FM9wm9YIM2o",
-      "added_at": "2026-07-11T13:12:45Z"
+      "added_at": "2026-07-11T13:12:45Z",
+      "playlist_index": 34
     },
     {
       "rank": 117,
@@ -1172,7 +1288,8 @@
       "date": "2026-07-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=M2T2NRrE6ZQ",
-      "added_at": "2026-07-09T13:02:44Z"
+      "added_at": "2026-07-09T13:02:44Z",
+      "playlist_index": 60
     },
     {
       "rank": 118,
@@ -1182,7 +1299,8 @@
       "date": "2026-07-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=01KT7MYE2ZI",
-      "added_at": "2027-01-01T11:16:44Z"
+      "added_at": "2027-01-01T11:16:44Z",
+      "playlist_index": 32
     },
     {
       "rank": 119,
@@ -1192,7 +1310,8 @@
       "date": "2026-07-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=yRUUUTIuJmQ",
-      "added_at": "2026-07-09T13:13:47Z"
+      "added_at": "2026-07-09T13:13:47Z",
+      "playlist_index": 37
     },
     {
       "rank": 120,
@@ -1202,7 +1321,8 @@
       "date": "2026-07-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=S3NuKXJNNB8",
-      "added_at": "2026-07-09T13:14:38Z"
+      "added_at": "2026-07-09T13:14:38Z",
+      "playlist_index": 36
     },
     {
       "rank": 121,
@@ -1212,7 +1332,8 @@
       "date": "2026-07-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=MvRRqNYlym0",
-      "added_at": "2026-07-10T13:12:35Z"
+      "added_at": "2026-07-10T13:12:35Z",
+      "playlist_index": 35
     },
     {
       "rank": 122,
@@ -1222,7 +1343,8 @@
       "date": "2026-07-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=D6JCFqMSD7I",
-      "added_at": "2026-07-09T13:13:02Z"
+      "added_at": "2026-07-09T13:13:02Z",
+      "playlist_index": 38
     },
     {
       "rank": 123,
@@ -1232,7 +1354,8 @@
       "date": "2026-07-08",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=OAZYnTVLUj0",
-      "added_at": "2026-07-09T13:15:14Z"
+      "added_at": "2026-07-09T13:15:14Z",
+      "playlist_index": 40
     },
     {
       "rank": 124,
@@ -1242,7 +1365,8 @@
       "date": "2026-07-08",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=HvGLPRQZQws",
-      "added_at": "2026-07-12T13:16:45Z"
+      "added_at": "2026-07-12T13:16:45Z",
+      "playlist_index": 39
     },
     {
       "rank": 125,
@@ -1252,7 +1376,8 @@
       "date": "2026-07-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=yakJjpVQ69k",
-      "added_at": "2026-07-06T13:13:18Z"
+      "added_at": "2026-07-06T13:13:18Z",
+      "playlist_index": 41
     },
     {
       "rank": 126,
@@ -1262,7 +1387,8 @@
       "date": "2026-07-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=iakLiPJbB3Y",
-      "added_at": "2026-07-06T13:12:30Z"
+      "added_at": "2026-07-06T13:12:30Z",
+      "playlist_index": 42
     },
     {
       "rank": 127,
@@ -1272,7 +1398,8 @@
       "date": "2026-07-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=XHPTmvBn9bM",
-      "added_at": "2026-07-06T00:00:00Z"
+      "added_at": "2026-07-06T00:00:00Z",
+      "playlist_index": 44
     },
     {
       "rank": 128,
@@ -1282,7 +1409,8 @@
       "date": "2026-07-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=HV0sEII79ig",
-      "added_at": "2026-07-06T00:00:00Z"
+      "added_at": "2026-07-06T00:00:00Z",
+      "playlist_index": 43
     },
     {
       "rank": 129,
@@ -1292,7 +1420,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://www.chunichi.co.jp/article/1276159",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 130,
@@ -1302,7 +1431,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://www.gizmodo.jp/article/2607-amazon-l205/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 131,
@@ -1312,7 +1442,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://prtimes.jp/main/html/rd/p/000000020.000128199.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 132,
@@ -1322,7 +1453,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://note.com/ictlink/n/n638323ebf2af",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 133,
@@ -1332,7 +1464,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://www.youtube.com/watch?v=OCSdedgY_6A",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 134,
@@ -1342,7 +1475,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2607-i-tracked-every-minute-of-my-day-with-this-open-source-tool/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 135,
@@ -1352,7 +1486,8 @@
       "date": "2026-07-05",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606this-underrated-claude-code-mode-makes-it-a-real-ide-rival/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 136,
@@ -1362,7 +1497,8 @@
       "date": "2026-07-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=B_Wfla-akrU",
-      "added_at": "2026-07-05T13:12:18Z"
+      "added_at": "2026-07-05T13:12:18Z",
+      "playlist_index": 45
     },
     {
       "rank": 137,
@@ -1372,7 +1508,8 @@
       "date": "2026-07-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=z2a7bF_xBz4",
-      "added_at": "2026-07-04T15:06:27Z"
+      "added_at": "2026-07-04T15:06:27Z",
+      "playlist_index": 46
     },
     {
       "rank": 138,
@@ -1382,7 +1519,8 @@
       "date": "2026-07-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=oAqbM8OOtLI",
-      "added_at": "2026-07-04T15:04:59Z"
+      "added_at": "2026-07-04T15:04:59Z",
+      "playlist_index": 48
     },
     {
       "rank": 139,
@@ -1392,7 +1530,8 @@
       "date": "2026-07-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=W5dnoAgWiJw",
-      "added_at": "2026-07-04T15:03:33Z"
+      "added_at": "2026-07-04T15:03:33Z",
+      "playlist_index": 50
     },
     {
       "rank": 140,
@@ -1402,7 +1541,8 @@
       "date": "2026-07-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=L507qYrHWHk",
-      "added_at": "2026-07-04T15:04:16Z"
+      "added_at": "2026-07-04T15:04:16Z",
+      "playlist_index": 49
     },
     {
       "rank": 141,
@@ -1412,7 +1552,8 @@
       "date": "2026-07-03",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=1sbRN6jGdv8",
-      "added_at": "2026-07-04T15:05:45Z"
+      "added_at": "2026-07-04T15:05:45Z",
+      "playlist_index": 47
     },
     {
       "rank": 142,
@@ -1422,7 +1563,8 @@
       "date": "2026-07-02",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=RQ-iv4Yhv6o",
-      "added_at": "2026-07-04T22:12:10Z"
+      "added_at": "2026-07-04T22:12:10Z",
+      "playlist_index": 51
     },
     {
       "rank": 143,
@@ -1432,7 +1574,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/d5bfb504-7f8a-4cdf-8c19-ede29a4c4dc8/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 144,
@@ -1442,7 +1585,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://boxing-master.com/news/jesse-rodriguez-vs-christian-medina-set-to-take-place-following-postponement-of-canelos-october-event-wba-and-wbo-world-bantamweight-title-unification-bout/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 145,
@@ -1452,7 +1596,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://zenn.dev/branbran/articles/9a30731236caac",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 146,
@@ -1462,7 +1607,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://qiita.com/yuyanz/items/5c96232d188ecfb2544b",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 147,
@@ -1472,7 +1618,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606you-dont-need-a-second-monitor/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 148,
@@ -1482,7 +1629,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://qiita.com/wataru86/items/b859f1578191a1e15808",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 149,
@@ -1492,7 +1640,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://www.technologyreview.jp/s/385473/ai-agents-are-not-your-coworkers/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 150,
@@ -1502,7 +1651,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://www.sbbit.jp/article/cont1/185732",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 151,
@@ -1512,7 +1662,8 @@
       "date": "2026-07-02",
       "playlist": "",
       "url": "https://www.businessinsider.jp/article/2606-ai-writing-all-startup-code-thats-creating-a-new-problem/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 152,
@@ -1522,7 +1673,8 @@
       "date": "2026-07-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=q8EDoQhQqXo",
-      "added_at": "2026-07-04T22:13:01Z"
+      "added_at": "2026-07-04T22:13:01Z",
+      "playlist_index": 53
     },
     {
       "rank": 153,
@@ -1532,7 +1684,8 @@
       "date": "2026-07-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=O8ZUjBgQFFA",
-      "added_at": "2026-07-04T22:12:26Z"
+      "added_at": "2026-07-04T22:12:26Z",
+      "playlist_index": 54
     },
     {
       "rank": 154,
@@ -1542,7 +1695,8 @@
       "date": "2026-07-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=HzvK7RV47Wg",
-      "added_at": "2026-07-04T22:13:40Z"
+      "added_at": "2026-07-04T22:13:40Z",
+      "playlist_index": 52
     },
     {
       "rank": 155,
@@ -1552,7 +1706,8 @@
       "date": "2026-06-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=oo7T00tXnwc",
-      "added_at": "2026-07-04T22:14:19Z"
+      "added_at": "2026-07-04T22:14:19Z",
+      "playlist_index": 56
     },
     {
       "rank": 156,
@@ -1562,7 +1717,8 @@
       "date": "2026-06-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=aQmHBsv5KZ4",
-      "added_at": "2026-07-05T13:13:00Z"
+      "added_at": "2026-07-05T13:13:00Z",
+      "playlist_index": 55
     },
     {
       "rank": 157,
@@ -1572,7 +1728,8 @@
       "date": "2026-06-29",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=iF3UKxSO3CY",
-      "added_at": "2026-07-05T13:13:31Z"
+      "added_at": "2026-07-05T13:13:31Z",
+      "playlist_index": 57
     },
     {
       "rank": 158,
@@ -1582,7 +1739,8 @@
       "date": "2026-06-28",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=aILVm3R8Z6U",
-      "added_at": "2026-06-28T13:12:31Z"
+      "added_at": "2026-06-28T13:12:31Z",
+      "playlist_index": 59
     },
     {
       "rank": 159,
@@ -1592,7 +1750,8 @@
       "date": "2026-06-28",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=SaxRKM9NfGg",
-      "added_at": "2026-07-05T13:14:17Z"
+      "added_at": "2026-07-05T13:14:17Z",
+      "playlist_index": 58
     },
     {
       "rank": 160,
@@ -1602,7 +1761,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://forest.watch.impress.co.jp/docs/news/2119180.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 161,
@@ -1612,7 +1772,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://japan.zdnet.com/article/35249385/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 162,
@@ -1622,7 +1783,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://www.gizmodo.jp/article/msi-pro-mp2412-review-nvn/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 163,
@@ -1632,7 +1794,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://qiita.com/yuyanz/items/5c96232d188ecfb2544b",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 164,
@@ -1642,7 +1805,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://b.hatena.ne.jp/entry/s/zenn.dev/sta/articles/2026-06-20-vscode-scb",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 165,
@@ -1652,7 +1816,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://prtimes.jp/main/html/rd/p/000000160.000115435.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 166,
@@ -1662,7 +1827,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-notebooklm-settings-configure-notebook/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 167,
@@ -1672,7 +1838,8 @@
       "date": "2026-06-28",
       "playlist": "",
       "url": "https://forest.watch.impress.co.jp/docs/news/2118762.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 168,
@@ -1682,7 +1849,8 @@
       "date": "2026-06-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=K3DfNymaDQQ",
-      "added_at": "2026-07-02T00:00:00Z"
+      "added_at": "2026-07-02T00:00:00Z",
+      "playlist_index": 61
     },
     {
       "rank": 169,
@@ -1692,7 +1860,8 @@
       "date": "2026-06-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Fdu0pq6_WFE",
-      "added_at": "2026-06-28T13:01:30Z"
+      "added_at": "2026-06-28T13:01:30Z",
+      "playlist_index": 65
     },
     {
       "rank": 170,
@@ -1702,7 +1871,8 @@
       "date": "2026-06-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=CDC2meTX6ZU",
-      "added_at": "2027-01-01T11:17:24Z"
+      "added_at": "2027-01-01T11:17:24Z",
+      "playlist_index": 29
     },
     {
       "rank": 171,
@@ -1712,7 +1882,8 @@
       "date": "2026-06-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=TZjEFa5xACY",
-      "added_at": "2026-07-05T13:15:27Z"
+      "added_at": "2026-07-05T13:15:27Z",
+      "playlist_index": 60
     },
     {
       "rank": 172,
@@ -1722,7 +1893,8 @@
       "date": "2026-06-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Rpt9cN48xnY",
-      "added_at": "2026-06-28T13:13:34Z"
+      "added_at": "2026-06-28T13:13:34Z",
+      "playlist_index": 61
     },
     {
       "rank": 173,
@@ -1732,7 +1904,8 @@
       "date": "2026-06-27",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Fgo7FIl6rJ4",
-      "added_at": "2026-06-28T13:13:12Z"
+      "added_at": "2026-06-28T13:13:12Z",
+      "playlist_index": 62
     },
     {
       "rank": 174,
@@ -1742,7 +1915,8 @@
       "date": "2026-06-27",
       "playlist": "",
       "url": "https://x.com/masaki_lipple/status/2062738743115784252",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 175,
@@ -1752,7 +1926,8 @@
       "date": "2026-06-26",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=QIlzqc7DO7c",
-      "added_at": "2026-06-27T22:12:10Z"
+      "added_at": "2026-06-27T22:12:10Z",
+      "playlist_index": 63
     },
     {
       "rank": 176,
@@ -1762,7 +1937,8 @@
       "date": "2026-06-26",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=4Ho0MXS4StQ",
-      "added_at": "2026-06-28T13:14:18Z"
+      "added_at": "2026-06-28T13:14:18Z",
+      "playlist_index": 64
     },
     {
       "rank": 177,
@@ -1772,7 +1948,8 @@
       "date": "2026-06-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=7Zx56oIRjsA",
-      "added_at": "2026-07-02T00:00:00Z"
+      "added_at": "2026-07-02T00:00:00Z",
+      "playlist_index": 63
     },
     {
       "rank": 178,
@@ -1782,7 +1959,8 @@
       "date": "2026-06-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=K6iY4RjtA28",
-      "added_at": "2026-06-26T13:12:24Z"
+      "added_at": "2026-06-26T13:12:24Z",
+      "playlist_index": 66
     },
     {
       "rank": 179,
@@ -1792,7 +1970,8 @@
       "date": "2026-06-25",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=49mkTNhn1Zc",
-      "added_at": "2026-06-27T22:12:33Z"
+      "added_at": "2026-06-27T22:12:33Z",
+      "playlist_index": 65
     },
     {
       "rank": 180,
@@ -1802,7 +1981,8 @@
       "date": "2026-06-24",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=D9pjSEK-a0I",
-      "added_at": "2026-07-05T22:13:39Z"
+      "added_at": "2026-07-05T22:13:39Z",
+      "playlist_index": 67
     },
     {
       "rank": 181,
@@ -1812,7 +1992,8 @@
       "date": "2026-06-23",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=hml74F2ajYs",
-      "added_at": "2026-07-05T22:14:21Z"
+      "added_at": "2026-07-05T22:14:21Z",
+      "playlist_index": 68
     },
     {
       "rank": 182,
@@ -1822,7 +2003,8 @@
       "date": "2026-06-23",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=E21qNVtyUlc",
-      "added_at": "2026-06-23T13:12:30Z"
+      "added_at": "2026-06-23T13:12:30Z",
+      "playlist_index": 69
     },
     {
       "rank": 183,
@@ -1832,7 +2014,8 @@
       "date": "2026-06-22",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=r6Fhde5qXZk",
-      "added_at": "2026-06-22T22:12:04Z"
+      "added_at": "2026-06-22T22:12:04Z",
+      "playlist_index": 70
     },
     {
       "rank": 184,
@@ -1842,7 +2025,8 @@
       "date": "2026-06-22",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=KQTu8lhsrGg",
-      "added_at": "2026-06-22T13:12:29Z"
+      "added_at": "2026-06-22T13:12:29Z",
+      "playlist_index": 71
     },
     {
       "rank": 185,
@@ -1852,7 +2036,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://codezine.jp/article/detail/24493",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 186,
@@ -1862,7 +2047,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://www.ncctv.co.jp/imakore/article/16599616",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 187,
@@ -1872,7 +2058,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://logmi.jp/main/skillup/333566",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 188,
@@ -1882,7 +2069,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://logmi.jp/main/skillup/333565",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 189,
@@ -1892,7 +2080,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-book_to_read-1974/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 190,
@@ -1902,7 +2091,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://forest.watch.impress.co.jp/docs/news/2118403.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 191,
@@ -1912,7 +2102,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://forest.watch.impress.co.jp/docs/news/2117709.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 192,
@@ -1922,7 +2113,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://m.youtube.com/watch?v=lpUsMUK0qZc",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 193,
@@ -1932,7 +2124,8 @@
       "date": "2026-06-22",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-let-claude-organize-chaotic-obsidian-vault-found-connections-forgotten/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 194,
@@ -1942,7 +2135,8 @@
       "date": "2026-06-21",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=I2cXMogu_9o",
-      "added_at": "2026-07-12T13:03:28Z"
+      "added_at": "2026-07-12T13:03:28Z",
+      "playlist_index": 57
     },
     {
       "rank": 195,
@@ -1952,7 +2146,8 @@
       "date": "2026-06-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=zWNylNTZ4kg",
-      "added_at": "2026-06-22T22:13:13Z"
+      "added_at": "2026-06-22T22:13:13Z",
+      "playlist_index": 72
     },
     {
       "rank": 196,
@@ -1962,7 +2157,8 @@
       "date": "2026-06-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=t9uSEpW5ExI",
-      "added_at": "2026-06-21T13:13:49Z"
+      "added_at": "2026-06-21T13:13:49Z",
+      "playlist_index": 74
     },
     {
       "rank": 197,
@@ -1972,7 +2168,8 @@
       "date": "2026-06-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=SIpjyQIKovc",
-      "added_at": "2026-06-21T13:12:59Z"
+      "added_at": "2026-06-21T13:12:59Z",
+      "playlist_index": 75
     },
     {
       "rank": 198,
@@ -1982,7 +2179,8 @@
       "date": "2026-06-21",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=2-8cXaRHlqI",
-      "added_at": "2026-06-22T22:12:49Z"
+      "added_at": "2026-06-22T22:12:49Z",
+      "playlist_index": 73
     },
     {
       "rank": 199,
@@ -1992,7 +2190,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=lVeWukyWFmk",
-      "added_at": "2026-06-20T13:13:11Z"
+      "added_at": "2026-06-20T13:13:11Z",
+      "playlist_index": 78
     },
     {
       "rank": 200,
@@ -2002,7 +2201,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=W83eyRw1ny0",
-      "added_at": "2026-06-21T13:14:25Z"
+      "added_at": "2026-06-21T13:14:25Z",
+      "playlist_index": 79
     },
     {
       "rank": 201,
@@ -2012,7 +2212,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=NJthL8W18B8",
-      "added_at": "2026-06-21T22:12:01Z"
+      "added_at": "2026-06-21T22:12:01Z",
+      "playlist_index": 81
     },
     {
       "rank": 202,
@@ -2022,7 +2223,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=JsRiRX5LvBA",
-      "added_at": "2026-06-22T22:14:03Z"
+      "added_at": "2026-06-22T22:14:03Z",
+      "playlist_index": 77
     },
     {
       "rank": 203,
@@ -2032,7 +2234,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=JOlxRtwe7SA",
-      "added_at": "2026-06-20T13:12:34Z"
+      "added_at": "2026-06-20T13:12:34Z",
+      "playlist_index": 80
     },
     {
       "rank": 204,
@@ -2042,7 +2245,8 @@
       "date": "2026-06-20",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=-r4WfSN-PtY",
-      "added_at": "2026-06-21T13:15:56Z"
+      "added_at": "2026-06-21T13:15:56Z",
+      "playlist_index": 76
     },
     {
       "rank": 205,
@@ -2052,7 +2256,8 @@
       "date": "2026-06-19",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=k_AE5UDVESI",
-      "added_at": "2026-06-26T13:13:13Z"
+      "added_at": "2026-06-26T13:13:13Z",
+      "playlist_index": 82
     },
     {
       "rank": 206,
@@ -2062,7 +2267,8 @@
       "date": "2026-06-19",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=cpes6XoiQ8c",
-      "added_at": "2026-06-19T13:12:51Z"
+      "added_at": "2026-06-19T13:12:51Z",
+      "playlist_index": 83
     },
     {
       "rank": 207,
@@ -2072,7 +2278,8 @@
       "date": "2026-06-18",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=v1gS4PF5RR8",
-      "added_at": "2026-06-20T13:14:32Z"
+      "added_at": "2026-06-20T13:14:32Z",
+      "playlist_index": 85
     },
     {
       "rank": 208,
@@ -2082,7 +2289,8 @@
       "date": "2026-06-18",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=l-GrmmuM-Jo",
-      "added_at": "2026-06-20T13:13:50Z"
+      "added_at": "2026-06-20T13:13:50Z",
+      "playlist_index": 86
     },
     {
       "rank": 209,
@@ -2092,7 +2300,8 @@
       "date": "2026-06-18",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=2MxUo_TQ7rI",
-      "added_at": "2026-06-23T13:13:20Z"
+      "added_at": "2026-06-23T13:13:20Z",
+      "playlist_index": 84
     },
     {
       "rank": 210,
@@ -2102,7 +2311,8 @@
       "date": "2026-06-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=SCSaRyOd4VI",
-      "added_at": "2026-06-20T22:01:22Z"
+      "added_at": "2026-06-20T22:01:22Z",
+      "playlist_index": 66
     },
     {
       "rank": 211,
@@ -2112,7 +2322,8 @@
       "date": "2026-06-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=eSM8g33b8I0",
-      "added_at": "2026-06-19T13:14:16Z"
+      "added_at": "2026-06-19T13:14:16Z",
+      "playlist_index": 87
     },
     {
       "rank": 212,
@@ -2122,7 +2333,8 @@
       "date": "2026-06-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=dK6kvaQnt-c",
-      "added_at": "2026-06-17T13:12:32Z"
+      "added_at": "2026-06-17T13:12:32Z",
+      "playlist_index": 91
     },
     {
       "rank": 213,
@@ -2132,7 +2344,8 @@
       "date": "2026-06-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=BT0sS_7y-bA",
-      "added_at": "2026-06-17T13:13:18Z"
+      "added_at": "2026-06-17T13:13:18Z",
+      "playlist_index": 90
     },
     {
       "rank": 214,
@@ -2142,7 +2355,8 @@
       "date": "2026-06-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=AG31sQQPfhI",
-      "added_at": "2026-06-21T13:16:30Z"
+      "added_at": "2026-06-21T13:16:30Z",
+      "playlist_index": 89
     },
     {
       "rank": 215,
@@ -2152,7 +2366,8 @@
       "date": "2026-06-17",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=8fTKOELk_FI",
-      "added_at": "2026-06-19T13:13:39Z"
+      "added_at": "2026-06-19T13:13:39Z",
+      "playlist_index": 88
     },
     {
       "rank": 216,
@@ -2162,7 +2377,8 @@
       "date": "2026-06-16",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ts5Qtqdhm6g",
-      "added_at": "2026-06-17T13:13:49Z"
+      "added_at": "2026-06-17T13:13:49Z",
+      "playlist_index": 92
     },
     {
       "rank": 217,
@@ -2172,7 +2388,8 @@
       "date": "2026-06-16",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Yhkt7XcJRWc",
-      "added_at": "2026-06-16T22:12:17Z"
+      "added_at": "2026-06-16T22:12:17Z",
+      "playlist_index": 93
     },
     {
       "rank": 218,
@@ -2182,7 +2399,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=pexvXmUqbvg",
-      "added_at": "2026-06-15T22:14:25Z"
+      "added_at": "2026-06-15T22:14:25Z",
+      "playlist_index": 95
     },
     {
       "rank": 219,
@@ -2192,7 +2410,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=g75DMY2hLas",
-      "added_at": "2026-06-15T22:12:07Z"
+      "added_at": "2026-06-15T22:12:07Z",
+      "playlist_index": 99
     },
     {
       "rank": 220,
@@ -2202,7 +2421,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=_luaqEBsxsk",
-      "added_at": "2026-06-16T13:12:31Z"
+      "added_at": "2026-06-16T13:12:31Z",
+      "playlist_index": 94
     },
     {
       "rank": 221,
@@ -2212,7 +2432,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=CV08cqYNpEA",
-      "added_at": "2026-06-15T22:12:45Z"
+      "added_at": "2026-06-15T22:12:45Z",
+      "playlist_index": 97
     },
     {
       "rank": 222,
@@ -2222,7 +2443,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=4_BWCPR0PD0",
-      "added_at": "2026-06-15T22:13:41Z"
+      "added_at": "2026-06-15T22:13:41Z",
+      "playlist_index": 96
     },
     {
       "rank": 223,
@@ -2232,7 +2454,8 @@
       "date": "2026-06-15",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=2DA_xINqlKE",
-      "added_at": "2026-06-21T22:12:40Z"
+      "added_at": "2026-06-21T22:12:40Z",
+      "playlist_index": 98
     },
     {
       "rank": 224,
@@ -2242,7 +2465,8 @@
       "date": "2026-06-15",
       "playlist": "",
       "url": "https://x.com/ai_jitan/status/2065200370083905907",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 225,
@@ -2252,7 +2476,8 @@
       "date": "2026-06-15",
       "playlist": "",
       "url": "https://b.hatena.ne.jp/entry/s/dev.classmethod.jp/articles/obsidian-web-clipper-url-tags/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 226,
@@ -2262,7 +2487,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://gigazine.net/news/20260613-files-md/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 227,
@@ -2272,7 +2498,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://president.jp/articles/-/113966",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 228,
@@ -2282,7 +2509,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://news.tv-asahi.co.jp/news_society/articles/900192678.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 229,
@@ -2292,7 +2520,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://qiita.com/ktdatascience/items/6f7e861f0cc7df3de4c0",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 230,
@@ -2302,7 +2531,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://dcross.impress.co.jp/docs/column/column20250703/004699-2.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 231,
@@ -2312,7 +2542,8 @@
       "date": "2026-06-14",
       "playlist": "",
       "url": "https://dcross.impress.co.jp/docs/column/column20250703/004699.html",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 232,
@@ -2322,7 +2553,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=sQiJWHD3F8U",
-      "added_at": "2026-06-14T13:22:54Z"
+      "added_at": "2026-06-14T13:22:54Z",
+      "playlist_index": null
     },
     {
       "rank": 233,
@@ -2332,7 +2564,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=oNciuhB8auI",
-      "added_at": "2026-06-14T13:25:46Z"
+      "added_at": "2026-06-14T13:25:46Z",
+      "playlist_index": null
     },
     {
       "rank": 234,
@@ -2342,7 +2575,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ULXfCGx1DUQ",
-      "added_at": "2026-06-14T13:23:31Z"
+      "added_at": "2026-06-14T13:23:31Z",
+      "playlist_index": null
     },
     {
       "rank": 235,
@@ -2352,7 +2586,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=5rvQtJL2_C8",
-      "added_at": "2026-06-14T13:24:36Z"
+      "added_at": "2026-06-14T13:24:36Z",
+      "playlist_index": null
     },
     {
       "rank": 236,
@@ -2362,7 +2597,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=3o4fDEN1FsM",
-      "added_at": "2026-06-14T13:24:09Z"
+      "added_at": "2026-06-14T13:24:09Z",
+      "playlist_index": null
     },
     {
       "rank": 237,
@@ -2372,7 +2608,8 @@
       "date": "2026-06-13",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=3iyZunLmxfQ",
-      "added_at": "2026-06-15T22:23:38Z"
+      "added_at": "2026-06-15T22:23:38Z",
+      "playlist_index": null
     },
     {
       "rank": 238,
@@ -2382,7 +2619,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.sankei.com/article/20260609-Z3R2VXYAMRJ7BAHZNJAFZMNT7Q/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 239,
@@ -2392,7 +2630,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606_businessinsider_2511-why-german-meals-are-so-simple/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 240,
@@ -2402,7 +2641,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-shokzjapan-opendots-2-opendots-air/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 241,
@@ -2412,7 +2652,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://esse-online.jp/articles/-/37407",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 242,
@@ -2422,7 +2663,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://melos.media/training/298523/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 243,
@@ -2432,7 +2674,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://active.nikkeibp.co.jp/atcl/act/19/00648/041000034/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 244,
@@ -2442,7 +2685,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-book_to_read-1966/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 245,
@@ -2452,7 +2696,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-book_to_read-1969/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 246,
@@ -2462,7 +2707,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://www.lifehacker.jp/article/2606-gizmodo_hearing-assist-earphone-er-100/",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 247,
@@ -2472,7 +2718,8 @@
       "date": "2026-06-13",
       "playlist": "",
       "url": "https://limo.media/articles/-/126320",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 248,
@@ -2482,7 +2729,8 @@
       "date": "2026-06-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=mXByXCfr5FM",
-      "added_at": "2026-06-14T22:12:55Z"
+      "added_at": "2026-06-14T22:12:55Z",
+      "playlist_index": null
     },
     {
       "rank": 249,
@@ -2492,7 +2740,8 @@
       "date": "2026-06-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=f9MlQ4C132I",
-      "added_at": "2026-06-14T22:12:13Z"
+      "added_at": "2026-06-14T22:12:13Z",
+      "playlist_index": null
     },
     {
       "rank": 250,
@@ -2502,7 +2751,8 @@
       "date": "2026-06-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=boQuaTAW7qU",
-      "added_at": "2026-06-14T22:14:42Z"
+      "added_at": "2026-06-14T22:14:42Z",
+      "playlist_index": null
     },
     {
       "rank": 251,
@@ -2512,7 +2762,8 @@
       "date": "2026-06-12",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=YfbHUlOjKJA",
-      "added_at": "2026-06-14T22:13:50Z"
+      "added_at": "2026-06-14T22:13:50Z",
+      "playlist_index": null
     },
     {
       "rank": 252,
@@ -2522,7 +2773,8 @@
       "date": "2026-06-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=diFfDj0dS0Q",
-      "added_at": "2026-06-15T13:13:03Z"
+      "added_at": "2026-06-15T13:13:03Z",
+      "playlist_index": null
     },
     {
       "rank": 253,
@@ -2532,7 +2784,8 @@
       "date": "2026-06-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=_8I7mqsnPtA",
-      "added_at": "2026-06-15T13:15:01Z"
+      "added_at": "2026-06-15T13:15:01Z",
+      "playlist_index": null
     },
     {
       "rank": 254,
@@ -2542,7 +2795,8 @@
       "date": "2026-06-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=SNY8gcPPws4",
-      "added_at": "2026-06-14T22:15:25Z"
+      "added_at": "2026-06-14T22:15:25Z",
+      "playlist_index": null
     },
     {
       "rank": 255,
@@ -2552,7 +2806,8 @@
       "date": "2026-06-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=3HjM7IACdV8",
-      "added_at": "2026-06-15T13:14:09Z"
+      "added_at": "2026-06-15T13:14:09Z",
+      "playlist_index": null
     },
     {
       "rank": 256,
@@ -2562,7 +2817,8 @@
       "date": "2026-06-11",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=-Eg0DI3lmo8",
-      "added_at": "2026-06-15T13:13:43Z"
+      "added_at": "2026-06-15T13:13:43Z",
+      "playlist_index": null
     },
     {
       "rank": 257,
@@ -2572,7 +2828,8 @@
       "date": "2026-06-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=FLk_2M6fVEs",
-      "added_at": "2026-06-14T13:02:06Z"
+      "added_at": "2026-06-14T13:02:06Z",
+      "playlist_index": 67
     },
     {
       "rank": 258,
@@ -2582,7 +2839,8 @@
       "date": "2026-06-10",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=CpJPJ-kK-xM",
-      "added_at": "2026-06-15T13:15:57Z"
+      "added_at": "2026-06-15T13:15:57Z",
+      "playlist_index": null
     },
     {
       "rank": 259,
@@ -2592,7 +2850,8 @@
       "date": "2026-06-10",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 260,
@@ -2602,7 +2861,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=wOZBN3qiFvU",
-      "added_at": "2026-06-16T22:13:19Z"
+      "added_at": "2026-06-16T22:13:19Z",
+      "playlist_index": null
     },
     {
       "rank": 261,
@@ -2612,7 +2872,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=kp8Sw57DL4g",
-      "added_at": "2026-06-16T13:14:22Z"
+      "added_at": "2026-06-16T13:14:22Z",
+      "playlist_index": null
     },
     {
       "rank": 262,
@@ -2622,7 +2883,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=eS4iBwdSJXk",
-      "added_at": "2026-06-16T13:13:04Z"
+      "added_at": "2026-06-16T13:13:04Z",
+      "playlist_index": null
     },
     {
       "rank": 263,
@@ -2632,7 +2894,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=XckM9eFa_vg",
-      "added_at": "2026-06-16T22:14:30Z"
+      "added_at": "2026-06-16T22:14:30Z",
+      "playlist_index": null
     },
     {
       "rank": 264,
@@ -2642,7 +2905,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=XPjzmVvZyfA",
-      "added_at": "2026-06-16T13:13:43Z"
+      "added_at": "2026-06-16T13:13:43Z",
+      "playlist_index": null
     },
     {
       "rank": 265,
@@ -2652,7 +2916,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=TwKbMr0s6OE",
-      "added_at": "2026-06-16T22:13:51Z"
+      "added_at": "2026-06-16T22:13:51Z",
+      "playlist_index": null
     },
     {
       "rank": 266,
@@ -2662,7 +2927,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=MNvJV8sZuiI",
-      "added_at": "2026-06-16T13:15:11Z"
+      "added_at": "2026-06-16T13:15:11Z",
+      "playlist_index": null
     },
     {
       "rank": 267,
@@ -2672,7 +2938,8 @@
       "date": "2026-06-09",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=7lIoZhD1Cp8",
-      "added_at": "2026-06-16T22:15:12Z"
+      "added_at": "2026-06-16T22:15:12Z",
+      "playlist_index": null
     },
     {
       "rank": 268,
@@ -2682,7 +2949,8 @@
       "date": "2026-06-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=faffAw0KmeU",
-      "added_at": "2026-06-08T22:51:56Z"
+      "added_at": "2026-06-08T22:51:56Z",
+      "playlist_index": 70
     },
     {
       "rank": 269,
@@ -2692,7 +2960,8 @@
       "date": "2026-06-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=-alpsRcFVX4",
-      "added_at": "2026-06-11T00:00:00Z"
+      "added_at": "2026-06-11T00:00:00Z",
+      "playlist_index": 69
     },
     {
       "rank": 270,
@@ -2702,7 +2971,8 @@
       "date": "2026-06-07",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Rf5K3reQWIM",
-      "added_at": "2026-06-17T13:14:44Z"
+      "added_at": "2026-06-17T13:14:44Z",
+      "playlist_index": null
     },
     {
       "rank": 271,
@@ -2712,7 +2982,8 @@
       "date": "2026-06-07",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=CHZcNLh893o",
-      "added_at": "2026-06-17T13:15:17Z"
+      "added_at": "2026-06-17T13:15:17Z",
+      "playlist_index": null
     },
     {
       "rank": 272,
@@ -2722,7 +2993,8 @@
       "date": "2026-06-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=F2pbdgCF4wo",
-      "added_at": "2026-06-17T22:14:41Z"
+      "added_at": "2026-06-17T22:14:41Z",
+      "playlist_index": null
     },
     {
       "rank": 273,
@@ -2732,7 +3004,8 @@
       "date": "2026-06-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=BgX2CsBJOXQ",
-      "added_at": "2026-06-17T22:12:06Z"
+      "added_at": "2026-06-17T22:12:06Z",
+      "playlist_index": null
     },
     {
       "rank": 274,
@@ -2742,7 +3015,8 @@
       "date": "2026-06-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=5MEh3IRkw5E",
-      "added_at": "2026-06-17T22:12:35Z"
+      "added_at": "2026-06-17T22:12:35Z",
+      "playlist_index": null
     },
     {
       "rank": 275,
@@ -2752,7 +3026,8 @@
       "date": "2026-06-06",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=-x1RMJrt1sU",
-      "added_at": "2026-06-17T22:13:22Z"
+      "added_at": "2026-06-17T22:13:22Z",
+      "playlist_index": null
     },
     {
       "rank": 276,
@@ -2762,7 +3037,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=oL8Fqv0yMA4",
-      "added_at": "2026-06-18T13:13:39Z"
+      "added_at": "2026-06-18T13:13:39Z",
+      "playlist_index": null
     },
     {
       "rank": 277,
@@ -2772,7 +3048,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=bogsZSiAwmY",
-      "added_at": "2026-06-18T13:15:18Z"
+      "added_at": "2026-06-18T13:15:18Z",
+      "playlist_index": null
     },
     {
       "rank": 278,
@@ -2782,7 +3059,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=a9mDBumlPP4",
-      "added_at": "2026-06-18T13:12:51Z"
+      "added_at": "2026-06-18T13:12:51Z",
+      "playlist_index": null
     },
     {
       "rank": 279,
@@ -2792,7 +3070,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=IShvdyZWwNc",
-      "added_at": "2026-06-17T22:15:23Z"
+      "added_at": "2026-06-17T22:15:23Z",
+      "playlist_index": null
     },
     {
       "rank": 280,
@@ -2802,7 +3081,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=BNHrLHl1DKQ",
-      "added_at": "2026-06-23T13:13:50Z"
+      "added_at": "2026-06-23T13:13:50Z",
+      "playlist_index": null
     },
     {
       "rank": 281,
@@ -2812,7 +3092,8 @@
       "date": "2026-06-05",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=1iWecewAgJ4",
-      "added_at": "2026-06-18T13:14:25Z"
+      "added_at": "2026-06-18T13:14:25Z",
+      "playlist_index": null
     },
     {
       "rank": 282,
@@ -2822,7 +3103,8 @@
       "date": "2026-06-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=b4LscPd-c-Q",
-      "added_at": "2026-06-18T13:15:59Z"
+      "added_at": "2026-06-18T13:15:59Z",
+      "playlist_index": null
     },
     {
       "rank": 283,
@@ -2832,7 +3114,8 @@
       "date": "2026-06-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=VzAEj2_4wCw",
-      "added_at": "2026-06-18T22:12:27Z"
+      "added_at": "2026-06-18T22:12:27Z",
+      "playlist_index": null
     },
     {
       "rank": 284,
@@ -2842,7 +3125,8 @@
       "date": "2026-06-04",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=PXFz-GajcQ8",
-      "added_at": "2026-06-18T22:13:06Z"
+      "added_at": "2026-06-18T22:13:06Z",
+      "playlist_index": null
     },
     {
       "rank": 285,
@@ -2852,7 +3136,8 @@
       "date": "2026-06-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=W5BVH6UadFk",
-      "added_at": "2026-06-13T00:00:00Z"
+      "added_at": "2026-06-13T00:00:00Z",
+      "playlist_index": 68
     },
     {
       "rank": 286,
@@ -2862,7 +3147,8 @@
       "date": "2026-06-02",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=gn67Aso0w50",
-      "added_at": "2026-06-19T13:15:06Z"
+      "added_at": "2026-06-19T13:15:06Z",
+      "playlist_index": null
     },
     {
       "rank": 287,
@@ -2872,7 +3158,8 @@
       "date": "2026-06-02",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Xn29p9mXUOE",
-      "added_at": "2026-06-18T22:13:47Z"
+      "added_at": "2026-06-18T22:13:47Z",
+      "playlist_index": null
     },
     {
       "rank": 288,
@@ -2882,7 +3169,8 @@
       "date": "2026-06-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=qWoToCfovIw",
-      "added_at": "2026-06-19T22:12:30Z"
+      "added_at": "2026-06-19T22:12:30Z",
+      "playlist_index": null
     },
     {
       "rank": 289,
@@ -2892,7 +3180,8 @@
       "date": "2026-06-01",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=n6T4a_AKldc",
-      "added_at": "2026-06-19T13:15:49Z"
+      "added_at": "2026-06-19T13:15:49Z",
+      "playlist_index": null
     },
     {
       "rank": 290,
@@ -2902,7 +3191,8 @@
       "date": "2026-05-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=uWg7ILnmGC8",
-      "added_at": "2026-06-19T22:14:34Z"
+      "added_at": "2026-06-19T22:14:34Z",
+      "playlist_index": null
     },
     {
       "rank": 291,
@@ -2912,7 +3202,8 @@
       "date": "2026-05-31",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=ESGl8Juwytc",
-      "added_at": "2026-06-19T22:13:29Z"
+      "added_at": "2026-06-19T22:13:29Z",
+      "playlist_index": null
     },
     {
       "rank": 292,
@@ -2922,7 +3213,8 @@
       "date": "2026-05-31",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 293,
@@ -2932,7 +3224,8 @@
       "date": "2026-05-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=X_6mhTPXq_E",
-      "added_at": "2026-06-20T13:15:17Z"
+      "added_at": "2026-06-20T13:15:17Z",
+      "playlist_index": null
     },
     {
       "rank": 294,
@@ -2942,7 +3235,8 @@
       "date": "2026-05-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=Bho0xFFJVsI",
-      "added_at": "2026-06-19T22:16:11Z"
+      "added_at": "2026-06-19T22:16:11Z",
+      "playlist_index": null
     },
     {
       "rank": 295,
@@ -2952,7 +3246,8 @@
       "date": "2026-05-30",
       "playlist": "AI",
       "url": "https://www.youtube.com/watch?v=2JOLh8vtJS0",
-      "added_at": "2026-06-19T22:15:13Z"
+      "added_at": "2026-06-19T22:15:13Z",
+      "playlist_index": null
     },
     {
       "rank": 296,
@@ -2962,7 +3257,8 @@
       "date": "2026-05-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Oo1LOtmENzg",
-      "added_at": "2026-05-31T13:07:29Z"
+      "added_at": "2026-05-31T13:07:29Z",
+      "playlist_index": 74
     },
     {
       "rank": 297,
@@ -2972,7 +3268,8 @@
       "date": "2026-05-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=J7IY4-zEBWU",
-      "added_at": "2026-05-31T13:07:29Z"
+      "added_at": "2026-05-31T13:07:29Z",
+      "playlist_index": 75
     },
     {
       "rank": 298,
@@ -2982,7 +3279,8 @@
       "date": "2026-05-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=xbHORU684xI",
-      "added_at": "2026-05-27T00:00:00Z"
+      "added_at": "2026-05-27T00:00:00Z",
+      "playlist_index": 76
     },
     {
       "rank": 299,
@@ -2992,7 +3290,8 @@
       "date": "2026-05-23",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 300,
@@ -3002,7 +3301,8 @@
       "date": "2026-05-22",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 301,
@@ -3012,7 +3312,8 @@
       "date": "2026-05-21",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=KY1Sh0yy62c",
-      "added_at": "2026-05-25T00:00:00Z"
+      "added_at": "2026-05-25T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 302,
@@ -3022,7 +3323,8 @@
       "date": "2026-05-20",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=PWQ6KmF2vSg",
-      "added_at": "2026-05-23T00:00:00Z"
+      "added_at": "2026-05-23T00:00:00Z",
+      "playlist_index": 77
     },
     {
       "rank": 303,
@@ -3032,7 +3334,8 @@
       "date": "2026-05-20",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=72rzuEHAEiA",
-      "added_at": "2026-06-01T00:00:00Z"
+      "added_at": "2026-06-01T00:00:00Z",
+      "playlist_index": 73
     },
     {
       "rank": 304,
@@ -3042,7 +3345,8 @@
       "date": "2026-05-19",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 305,
@@ -3052,7 +3356,8 @@
       "date": "2026-05-18",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 306,
@@ -3062,7 +3367,8 @@
       "date": "2026-05-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=tpP2ouxmwlY",
-      "added_at": "2026-05-18T13:04:36Z"
+      "added_at": "2026-05-18T13:04:36Z",
+      "playlist_index": 79
     },
     {
       "rank": 307,
@@ -3072,7 +3378,8 @@
       "date": "2026-05-16",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 308,
@@ -3082,7 +3389,8 @@
       "date": "2026-05-15",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=_Eskfb2NfBk",
-      "added_at": "2026-05-15T13:05:03Z"
+      "added_at": "2026-05-15T13:05:03Z",
+      "playlist_index": 82
     },
     {
       "rank": 309,
@@ -3092,7 +3400,8 @@
       "date": "2026-05-15",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=9dCsdOz00TY",
-      "added_at": "2026-05-17T00:00:00Z"
+      "added_at": "2026-05-17T00:00:00Z",
+      "playlist_index": 80
     },
     {
       "rank": 310,
@@ -3102,7 +3411,8 @@
       "date": "2026-05-13",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 311,
@@ -3112,7 +3422,8 @@
       "date": "2026-05-12",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=did_UNzi09M",
-      "added_at": "2026-05-13T13:06:46Z"
+      "added_at": "2026-05-13T13:06:46Z",
+      "playlist_index": 83
     },
     {
       "rank": 312,
@@ -3122,7 +3433,8 @@
       "date": "2026-05-12",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=UTL04ukIxOY",
-      "added_at": "2026-05-13T13:06:46Z"
+      "added_at": "2026-05-13T13:06:46Z",
+      "playlist_index": 85
     },
     {
       "rank": 313,
@@ -3132,7 +3444,8 @@
       "date": "2026-05-12",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=LzThH7ELZpQ",
-      "added_at": "2026-05-13T13:06:46Z"
+      "added_at": "2026-05-13T13:06:46Z",
+      "playlist_index": 84
     },
     {
       "rank": 314,
@@ -3142,7 +3455,8 @@
       "date": "2026-05-12",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 315,
@@ -3152,7 +3466,8 @@
       "date": "2026-05-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=9juJXnkP5sQ",
-      "added_at": "2026-05-11T13:08:20Z"
+      "added_at": "2026-05-11T13:08:20Z",
+      "playlist_index": 86
     },
     {
       "rank": 316,
@@ -3162,7 +3477,8 @@
       "date": "2026-05-11",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 317,
@@ -3172,7 +3488,8 @@
       "date": "2026-05-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=yvPRPJcRIhc",
-      "added_at": "2026-05-10T13:08:10Z"
+      "added_at": "2026-05-10T13:08:10Z",
+      "playlist_index": 90
     },
     {
       "rank": 318,
@@ -3182,7 +3499,8 @@
       "date": "2026-05-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=VLe7OWWHJsI",
-      "added_at": "2026-05-11T13:08:20Z"
+      "added_at": "2026-05-11T13:08:20Z",
+      "playlist_index": 88
     },
     {
       "rank": 319,
@@ -3192,7 +3510,8 @@
       "date": "2026-05-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Js9GGaZgoCU",
-      "added_at": "2026-05-11T13:08:20Z"
+      "added_at": "2026-05-11T13:08:20Z",
+      "playlist_index": 87
     },
     {
       "rank": 320,
@@ -3202,7 +3521,8 @@
       "date": "2026-05-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=AWjHGThKV14",
-      "added_at": "2026-05-10T13:08:10Z"
+      "added_at": "2026-05-10T13:08:10Z",
+      "playlist_index": 89
     },
     {
       "rank": 321,
@@ -3212,7 +3532,8 @@
       "date": "2026-05-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=839Gssu5xxM",
-      "added_at": "2026-05-10T13:08:10Z"
+      "added_at": "2026-05-10T13:08:10Z",
+      "playlist_index": 91
     },
     {
       "rank": 322,
@@ -3222,7 +3543,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=zmtqmnKpy88",
-      "added_at": "2026-05-12T00:00:00Z"
+      "added_at": "2026-05-12T00:00:00Z",
+      "playlist_index": 92
     },
     {
       "rank": 323,
@@ -3232,7 +3554,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=z2IDudVZvdM",
-      "added_at": "2026-05-12T00:00:00Z"
+      "added_at": "2026-05-12T00:00:00Z",
+      "playlist_index": 98
     },
     {
       "rank": 324,
@@ -3242,7 +3565,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=y8BvYOvjTsY",
-      "added_at": "2026-05-11T13:08:20Z"
+      "added_at": "2026-05-11T13:08:20Z",
+      "playlist_index": 95
     },
     {
       "rank": 325,
@@ -3252,7 +3576,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=qRWoo-78WF8",
-      "added_at": "2026-05-10T13:08:10Z"
+      "added_at": "2026-05-10T13:08:10Z",
+      "playlist_index": 97
     },
     {
       "rank": 326,
@@ -3262,7 +3587,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=kCFVD1UVHsU",
-      "added_at": "2026-05-11T13:08:20Z"
+      "added_at": "2026-05-11T13:08:20Z",
+      "playlist_index": 99
     },
     {
       "rank": 327,
@@ -3272,7 +3598,8 @@
       "date": "2026-05-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=abYb1FfYrOs",
-      "added_at": "2026-05-10T13:08:10Z"
+      "added_at": "2026-05-10T13:08:10Z",
+      "playlist_index": 96
     },
     {
       "rank": 328,
@@ -3282,7 +3609,8 @@
       "date": "2026-05-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=tAatumlmhSM",
-      "added_at": "2026-05-12T00:00:00Z"
+      "added_at": "2026-05-12T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 329,
@@ -3292,7 +3620,8 @@
       "date": "2026-05-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=nG_fccesyYU",
-      "added_at": "2026-05-08T13:10:02Z"
+      "added_at": "2026-05-08T13:10:02Z",
+      "playlist_index": 100
     },
     {
       "rank": 330,
@@ -3302,7 +3631,8 @@
       "date": "2026-05-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ZRyrgfh8KeA",
-      "added_at": "2026-05-12T00:00:00Z"
+      "added_at": "2026-05-12T00:00:00Z",
+      "playlist_index": 93
     },
     {
       "rank": 331,
@@ -3312,7 +3642,8 @@
       "date": "2026-05-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=0yO0447wHpg",
-      "added_at": "2026-05-12T00:00:00Z"
+      "added_at": "2026-05-12T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 332,
@@ -3322,7 +3653,8 @@
       "date": "2026-05-06",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=DVHpNmukcAI",
-      "added_at": "2026-05-06T20:29:11Z"
+      "added_at": "2026-05-06T20:29:11Z",
+      "playlist_index": null
     },
     {
       "rank": 333,
@@ -3332,7 +3664,8 @@
       "date": "2026-05-06",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=CU86oEwriRo",
-      "added_at": "2026-05-06T20:29:11Z"
+      "added_at": "2026-05-06T20:29:11Z",
+      "playlist_index": null
     },
     {
       "rank": 334,
@@ -3342,7 +3675,8 @@
       "date": "2026-05-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=w7o5_PMfOLk",
-      "added_at": "2026-05-04T13:07:57Z"
+      "added_at": "2026-05-04T13:07:57Z",
+      "playlist_index": null
     },
     {
       "rank": 335,
@@ -3352,7 +3686,8 @@
       "date": "2026-05-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=rY88SiTq6YY",
-      "added_at": "2026-05-04T13:07:57Z"
+      "added_at": "2026-05-04T13:07:57Z",
+      "playlist_index": null
     },
     {
       "rank": 336,
@@ -3362,7 +3697,8 @@
       "date": "2026-05-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ecuQ8NLBQpM",
-      "added_at": "2026-05-06T20:29:11Z"
+      "added_at": "2026-05-06T20:29:11Z",
+      "playlist_index": null
     },
     {
       "rank": 337,
@@ -3372,7 +3708,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ubBiqbNXo9g",
-      "added_at": "2026-05-03T00:00:00Z"
+      "added_at": "2026-05-03T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 338,
@@ -3382,7 +3719,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=pIYGy8RH5FY",
-      "added_at": "2026-05-06T20:29:11Z"
+      "added_at": "2026-05-06T20:29:11Z",
+      "playlist_index": null
     },
     {
       "rank": 339,
@@ -3392,7 +3730,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=oDZzcVkQhhI",
-      "added_at": "2026-05-03T00:00:00Z"
+      "added_at": "2026-05-03T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 340,
@@ -3402,7 +3741,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=hAp_i9lZILc",
-      "added_at": "2026-05-03T00:00:00Z"
+      "added_at": "2026-05-03T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 341,
@@ -3412,7 +3752,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=h0KUA2PKkcw",
-      "added_at": "2026-05-03T00:00:00Z"
+      "added_at": "2026-05-03T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 342,
@@ -3422,7 +3763,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ev0a10P9cz8",
-      "added_at": "2026-05-04T13:07:57Z"
+      "added_at": "2026-05-04T13:07:57Z",
+      "playlist_index": null
     },
     {
       "rank": 343,
@@ -3432,7 +3774,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=RKiNmX33wBU",
-      "added_at": "2026-05-07T00:00:00Z"
+      "added_at": "2026-05-07T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 344,
@@ -3442,7 +3785,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Lb84drXAaTA",
-      "added_at": "2026-05-04T13:07:57Z"
+      "added_at": "2026-05-04T13:07:57Z",
+      "playlist_index": null
     },
     {
       "rank": 345,
@@ -3452,7 +3796,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=J71h5UZpvto",
-      "added_at": "2026-05-06T20:29:11Z"
+      "added_at": "2026-05-06T20:29:11Z",
+      "playlist_index": null
     },
     {
       "rank": 346,
@@ -3462,7 +3807,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=AynQrYxC24w",
-      "added_at": "2026-05-03T00:00:00Z"
+      "added_at": "2026-05-03T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 347,
@@ -3472,7 +3818,8 @@
       "date": "2026-05-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=8clwU5iksXc",
-      "added_at": "2026-05-04T13:07:57Z"
+      "added_at": "2026-05-04T13:07:57Z",
+      "playlist_index": null
     },
     {
       "rank": 348,
@@ -3482,7 +3829,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=z3jS7IFhT3A",
-      "added_at": "2026-05-06T13:07:59Z"
+      "added_at": "2026-05-06T13:07:59Z",
+      "playlist_index": null
     },
     {
       "rank": 349,
@@ -3492,7 +3840,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=vBT2gvrO8HM",
-      "added_at": "2026-05-06T13:07:59Z"
+      "added_at": "2026-05-06T13:07:59Z",
+      "playlist_index": null
     },
     {
       "rank": 350,
@@ -3502,7 +3851,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ftb_lAV7k-Y",
-      "added_at": "2026-05-07T00:00:00Z"
+      "added_at": "2026-05-07T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 351,
@@ -3512,7 +3862,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=RFhZOImLqMY",
-      "added_at": "2026-05-05T13:06:57Z"
+      "added_at": "2026-05-05T13:06:57Z",
+      "playlist_index": null
     },
     {
       "rank": 352,
@@ -3522,7 +3873,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=QGncEwDj9FI",
-      "added_at": "2026-05-05T13:06:57Z"
+      "added_at": "2026-05-05T13:06:57Z",
+      "playlist_index": null
     },
     {
       "rank": 353,
@@ -3532,7 +3884,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=MTa3Fz-Ltd4",
-      "added_at": "2026-05-05T13:06:57Z"
+      "added_at": "2026-05-05T13:06:57Z",
+      "playlist_index": null
     },
     {
       "rank": 354,
@@ -3542,7 +3895,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=BVjzWe_6Sac",
-      "added_at": "2026-05-06T13:07:59Z"
+      "added_at": "2026-05-06T13:07:59Z",
+      "playlist_index": null
     },
     {
       "rank": 355,
@@ -3552,7 +3906,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Ae-sdk5AzTY",
-      "added_at": "2026-05-05T13:06:57Z"
+      "added_at": "2026-05-05T13:06:57Z",
+      "playlist_index": null
     },
     {
       "rank": 356,
@@ -3562,7 +3917,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=85Edwt8zC3o",
-      "added_at": "2026-05-06T13:07:59Z"
+      "added_at": "2026-05-06T13:07:59Z",
+      "playlist_index": null
     },
     {
       "rank": 357,
@@ -3572,7 +3928,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=5kbcsue5q1U",
-      "added_at": "2026-05-06T13:07:59Z"
+      "added_at": "2026-05-06T13:07:59Z",
+      "playlist_index": null
     },
     {
       "rank": 358,
@@ -3582,7 +3939,8 @@
       "date": "2026-05-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=-fllefeFBW8",
-      "added_at": "2026-05-05T13:06:57Z"
+      "added_at": "2026-05-05T13:06:57Z",
+      "playlist_index": null
     },
     {
       "rank": 359,
@@ -3592,7 +3950,8 @@
       "date": "2026-05-01",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=l7_tex1mZl0",
-      "added_at": "2026-05-01T13:07:10Z"
+      "added_at": "2026-05-01T13:07:10Z",
+      "playlist_index": null
     },
     {
       "rank": 360,
@@ -3602,7 +3961,8 @@
       "date": "2026-05-01",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=GchUNw1g9-I",
-      "added_at": "2027-01-01T11:17:55Z"
+      "added_at": "2027-01-01T11:17:55Z",
+      "playlist_index": 62
     },
     {
       "rank": 361,
@@ -3612,7 +3972,8 @@
       "date": "2026-05-01",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=5Evh3FNPTXQ",
-      "added_at": "2026-05-01T13:07:10Z"
+      "added_at": "2026-05-01T13:07:10Z",
+      "playlist_index": null
     },
     {
       "rank": 362,
@@ -3622,7 +3983,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=r34mz7MwuiY",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 363,
@@ -3632,7 +3994,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=fkgIMKHWX0w",
-      "added_at": "2026-04-30T13:07:37Z"
+      "added_at": "2026-04-30T13:07:37Z",
+      "playlist_index": null
     },
     {
       "rank": 364,
@@ -3642,7 +4005,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=eZyewWhGaTQ",
-      "added_at": "2026-05-01T13:07:10Z"
+      "added_at": "2026-05-01T13:07:10Z",
+      "playlist_index": null
     },
     {
       "rank": 365,
@@ -3652,7 +4016,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=R2u7FTiUSvA",
-      "added_at": "2026-05-01T13:07:10Z"
+      "added_at": "2026-05-01T13:07:10Z",
+      "playlist_index": null
     },
     {
       "rank": 366,
@@ -3662,7 +4027,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Q3LKDJLDE8M",
-      "added_at": "2026-04-30T13:07:37Z"
+      "added_at": "2026-04-30T13:07:37Z",
+      "playlist_index": null
     },
     {
       "rank": 367,
@@ -3672,7 +4038,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=FOatz8XG6D4",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 368,
@@ -3682,7 +4049,8 @@
       "date": "2026-04-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=4h3vVpkKJ-g",
-      "added_at": "2026-05-01T13:07:10Z"
+      "added_at": "2026-05-01T13:07:10Z",
+      "playlist_index": null
     },
     {
       "rank": 369,
@@ -3692,7 +4060,8 @@
       "date": "2026-04-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=f4VQoU2pL-Y",
-      "added_at": "2026-04-30T13:07:37Z"
+      "added_at": "2026-04-30T13:07:37Z",
+      "playlist_index": null
     },
     {
       "rank": 370,
@@ -3702,7 +4071,8 @@
       "date": "2026-04-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=LMrCNWiqRCw",
-      "added_at": "2026-04-30T13:07:37Z"
+      "added_at": "2026-04-30T13:07:37Z",
+      "playlist_index": null
     },
     {
       "rank": 371,
@@ -3712,7 +4082,8 @@
       "date": "2026-04-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=96jN2OCOfLs",
-      "added_at": "2026-05-07T00:00:00Z"
+      "added_at": "2026-05-07T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 372,
@@ -3722,7 +4093,8 @@
       "date": "2026-04-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=7KYkUL4hd2U",
-      "added_at": "2026-04-30T13:07:37Z"
+      "added_at": "2026-04-30T13:07:37Z",
+      "playlist_index": null
     },
     {
       "rank": 373,
@@ -3732,7 +4104,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=wrt4BQwjQ0E",
-      "added_at": "2026-04-28T00:00:00Z"
+      "added_at": "2026-04-28T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 374,
@@ -3742,7 +4115,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=lp6sIfw3xR4",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 375,
@@ -3752,7 +4126,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=lgTYbLYeQQI",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 376,
@@ -3762,7 +4137,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=dWRideNNsSI",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 377,
@@ -3772,7 +4148,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=cjEYQcFoQjg",
-      "added_at": "2026-04-28T00:00:00Z"
+      "added_at": "2026-04-28T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 378,
@@ -3782,7 +4159,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=X_XsWMXppsk",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 379,
@@ -3792,7 +4170,8 @@
       "date": "2026-04-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=CKNRAYFb-H0",
-      "added_at": "2026-04-27T13:05:16Z"
+      "added_at": "2026-04-27T13:05:16Z",
+      "playlist_index": null
     },
     {
       "rank": 380,
@@ -3802,7 +4181,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=uTfJJMcDxtM",
-      "added_at": "2026-05-07T00:00:00Z"
+      "added_at": "2026-05-07T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 381,
@@ -3812,7 +4192,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=mFmFXdwHHHo",
-      "added_at": "2026-04-28T00:00:00Z"
+      "added_at": "2026-04-28T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 382,
@@ -3822,7 +4203,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ZuC-GthrD1A",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 383,
@@ -3832,7 +4214,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=KVVu-7dzPGI",
-      "added_at": "2026-04-30T00:00:00Z"
+      "added_at": "2026-04-30T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 384,
@@ -3842,7 +4225,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=DOUwVh8rYSU",
-      "added_at": "2026-05-07T00:00:00Z"
+      "added_at": "2026-05-07T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 385,
@@ -3852,7 +4236,8 @@
       "date": "2026-04-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=BTrnsMi5xSo",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 386,
@@ -3862,7 +4247,8 @@
       "date": "2026-04-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=rl0FRFQf7as",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 387,
@@ -3872,7 +4258,8 @@
       "date": "2026-04-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=dPceWSkKQ8g",
-      "added_at": "2026-05-08T13:10:02Z"
+      "added_at": "2026-05-08T13:10:02Z",
+      "playlist_index": null
     },
     {
       "rank": 388,
@@ -3882,7 +4269,8 @@
       "date": "2026-04-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=43WBfDjqQ_E",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 389,
@@ -3892,7 +4280,8 @@
       "date": "2026-04-24",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=zuUWDUwT_JY",
-      "added_at": "2026-05-16T00:00:00Z"
+      "added_at": "2026-05-16T00:00:00Z",
+      "playlist_index": 81
     },
     {
       "rank": 390,
@@ -3902,7 +4291,8 @@
       "date": "2026-04-24",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Ul_24Hr8FF4",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 391,
@@ -3912,7 +4302,8 @@
       "date": "2026-04-24",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=LL7sTQx1118",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 392,
@@ -3922,7 +4313,8 @@
       "date": "2026-04-23",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=yHk_JkU7Pnk",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 393,
@@ -3932,7 +4324,8 @@
       "date": "2026-04-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=PokfUReMhw4",
-      "added_at": "2026-04-30T00:00:00Z"
+      "added_at": "2026-04-30T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 394,
@@ -3942,7 +4335,8 @@
       "date": "2026-04-21",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=wIRjPBa50iE",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 395,
@@ -3952,7 +4346,8 @@
       "date": "2026-04-21",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=9fcbOOzzFWM",
-      "added_at": "2026-05-08T13:10:02Z"
+      "added_at": "2026-05-08T13:10:02Z",
+      "playlist_index": null
     },
     {
       "rank": 396,
@@ -3962,7 +4357,8 @@
       "date": "2026-04-19",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=r8y8-7Rv7mo",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 397,
@@ -3972,7 +4368,8 @@
       "date": "2026-04-19",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=STGdaNfRgcQ",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 398,
@@ -3982,7 +4379,8 @@
       "date": "2026-04-18",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=3WVqdJuJgTE",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 399,
@@ -3992,7 +4390,8 @@
       "date": "2026-04-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=hxRgKHD6xHI",
-      "added_at": "2026-05-21T00:00:00Z"
+      "added_at": "2026-05-21T00:00:00Z",
+      "playlist_index": 78
     },
     {
       "rank": 400,
@@ -4002,7 +4401,8 @@
       "date": "2026-04-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=UATv1CfBXKc",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 401,
@@ -4012,7 +4412,8 @@
       "date": "2026-04-17",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=GhRJyDJrfBI",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 402,
@@ -4022,7 +4423,8 @@
       "date": "2026-04-16",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 403,
@@ -4032,7 +4434,8 @@
       "date": "2026-04-16",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 404,
@@ -4042,7 +4445,8 @@
       "date": "2026-04-15",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=WRKQFqubRJo",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 405,
@@ -4052,7 +4456,8 @@
       "date": "2026-04-15",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 406,
@@ -4062,7 +4467,8 @@
       "date": "2026-04-15",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 407,
@@ -4072,7 +4478,8 @@
       "date": "2026-04-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=c9Bwv-SugJ0",
-      "added_at": "2026-05-08T13:10:02Z"
+      "added_at": "2026-05-08T13:10:02Z",
+      "playlist_index": null
     },
     {
       "rank": 408,
@@ -4082,7 +4489,8 @@
       "date": "2026-04-14",
       "playlist": "",
       "url": "",
-      "added_at": "2026-11-01T22:08:32"
+      "added_at": "2026-11-01T22:08:32",
+      "playlist_index": null
     },
     {
       "rank": 409,
@@ -4092,7 +4500,8 @@
       "date": "2026-04-12",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=tNvp5oMik4g",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 410,
@@ -4102,7 +4511,8 @@
       "date": "2026-04-10",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=19yTPb99ErI",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 411,
@@ -4112,7 +4522,8 @@
       "date": "2026-04-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=CacCW0i9h14",
-      "added_at": "2026-05-08T13:10:02Z"
+      "added_at": "2026-05-08T13:10:02Z",
+      "playlist_index": null
     },
     {
       "rank": 412,
@@ -4122,7 +4533,8 @@
       "date": "2026-04-07",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=HZ4W_mrd_LQ",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 413,
@@ -4132,7 +4544,8 @@
       "date": "2026-04-06",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=g3WjLmXkgJ8",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 414,
@@ -4142,7 +4555,8 @@
       "date": "2026-04-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=n9YC4UWNEXo",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 415,
@@ -4152,7 +4566,8 @@
       "date": "2026-04-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=ODMidb0Ojtk",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 416,
@@ -4162,7 +4577,8 @@
       "date": "2026-04-01",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=-crDgBoIqec",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 417,
@@ -4172,7 +4588,8 @@
       "date": "2026-03-28",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=0HmG44Shkr4",
-      "added_at": "2027-01-01T11:18:22Z"
+      "added_at": "2027-01-01T11:18:22Z",
+      "playlist_index": 15
     },
     {
       "rank": 418,
@@ -4182,7 +4599,8 @@
       "date": "2026-03-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=KWHdM3iIkFU",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 419,
@@ -4192,7 +4610,8 @@
       "date": "2026-03-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=i6Qm0O8k-j8",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 420,
@@ -4202,7 +4621,8 @@
       "date": "2026-03-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=BTX7dKnqXNA",
-      "added_at": "2026-05-02T13:06:20Z"
+      "added_at": "2026-05-02T13:06:20Z",
+      "playlist_index": null
     },
     {
       "rank": 421,
@@ -4212,7 +4632,8 @@
       "date": "2026-02-28",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=skUtQ7UN12k",
-      "added_at": "2026-05-09T00:00:00Z"
+      "added_at": "2026-05-09T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 422,
@@ -4222,7 +4643,8 @@
       "date": "2026-02-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=P-JgI26zag8",
-      "added_at": "2027-01-01T11:18:55Z"
+      "added_at": "2027-01-01T11:18:55Z",
+      "playlist_index": 39
     },
     {
       "rank": 423,
@@ -4232,7 +4654,8 @@
       "date": "2026-02-13",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=t--AaPEcAJk",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 424,
@@ -4242,7 +4665,8 @@
       "date": "2026-02-13",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=gdBBxzUlICY",
-      "added_at": "2027-01-01T11:19:35Z"
+      "added_at": "2027-01-01T11:19:35Z",
+      "playlist_index": 6
     },
     {
       "rank": 425,
@@ -4252,7 +4676,8 @@
       "date": "2026-02-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=yKfje4l7DY4",
-      "added_at": "2026-05-09T00:00:00Z"
+      "added_at": "2026-05-09T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 426,
@@ -4262,7 +4687,8 @@
       "date": "2026-01-30",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=mugwTKW_2hk",
-      "added_at": "2027-01-01T11:20:31Z"
+      "added_at": "2027-01-01T11:20:31Z",
+      "playlist_index": 64
     },
     {
       "rank": 427,
@@ -4272,7 +4698,8 @@
       "date": "2026-01-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=QOwXVOULw90",
-      "added_at": "2026-05-01T00:00:00Z"
+      "added_at": "2026-05-01T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 428,
@@ -4282,7 +4709,8 @@
       "date": "2026-01-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Chznm6kyDzE",
-      "added_at": "2026-05-13T13:06:46Z"
+      "added_at": "2026-05-13T13:06:46Z",
+      "playlist_index": 94
     },
     {
       "rank": 429,
@@ -4292,7 +4720,8 @@
       "date": "2026-01-09",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=AV3u-ISHsa0",
-      "added_at": "2026-06-01T00:00:00Z"
+      "added_at": "2026-06-01T00:00:00Z",
+      "playlist_index": 72
     },
     {
       "rank": 430,
@@ -4302,7 +4731,8 @@
       "date": "2025-12-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=CopB9aMooHQ",
-      "added_at": "2026-06-04T00:00:00Z"
+      "added_at": "2026-06-04T00:00:00Z",
+      "playlist_index": 71
     },
     {
       "rank": 431,
@@ -4312,7 +4742,8 @@
       "date": "2025-12-12",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=SvMAttCpeto",
-      "added_at": "2026-04-30T00:00:00Z"
+      "added_at": "2026-04-30T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 432,
@@ -4322,7 +4753,8 @@
       "date": "2025-12-05",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=NND6eZDXLX8",
-      "added_at": "2027-01-01T11:21:13Z"
+      "added_at": "2027-01-01T11:21:13Z",
+      "playlist_index": 23
     },
     {
       "rank": 433,
@@ -4332,7 +4764,8 @@
       "date": "2025-11-22",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=HgOyDcyqEew",
-      "added_at": "2027-01-01T11:22:09Z"
+      "added_at": "2027-01-01T11:22:09Z",
+      "playlist_index": 25
     },
     {
       "rank": 434,
@@ -4342,7 +4775,8 @@
       "date": "2025-10-25",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=5Twy3KNMsjk",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 435,
@@ -4352,7 +4786,8 @@
       "date": "2025-09-20",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=QWajM_JciKY",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 436,
@@ -4362,7 +4797,8 @@
       "date": "2025-09-08",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=HzqM_yRZLAw",
-      "added_at": "2027-01-01T11:22:57Z"
+      "added_at": "2027-01-01T11:22:57Z",
+      "playlist_index": 19
     },
     {
       "rank": 437,
@@ -4372,7 +4808,8 @@
       "date": "2025-08-29",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=FTpL-W-yjt4",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 438,
@@ -4382,7 +4819,8 @@
       "date": "2025-08-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=AnpedF0D7m8",
-      "added_at": "2027-01-01T11:23:41Z"
+      "added_at": "2027-01-01T11:23:41Z",
+      "playlist_index": 24
     },
     {
       "rank": 439,
@@ -4392,7 +4830,8 @@
       "date": "2025-08-03",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=1rkhXVKWOkY",
-      "added_at": "2027-01-01T11:24:19Z"
+      "added_at": "2027-01-01T11:24:19Z",
+      "playlist_index": 41
     },
     {
       "rank": 440,
@@ -4402,7 +4841,8 @@
       "date": "2025-08-01",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=LrVQIC-fc08",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 441,
@@ -4412,7 +4852,8 @@
       "date": "2025-07-26",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=liNz13kMqyk",
-      "added_at": "2026-05-02T13:06:20Z"
+      "added_at": "2026-05-02T13:06:20Z",
+      "playlist_index": null
     },
     {
       "rank": 442,
@@ -4422,7 +4863,8 @@
       "date": "2025-07-19",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=zbOBKz2VWFg",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 443,
@@ -4432,7 +4874,8 @@
       "date": "2025-07-11",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=US1mkc1JrHQ",
-      "added_at": "2026-05-09T00:00:00Z"
+      "added_at": "2026-05-09T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 444,
@@ -4442,7 +4885,8 @@
       "date": "2025-06-15",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Rd2Uh6iBjNk",
-      "added_at": "2026-04-26T21:36:08Z"
+      "added_at": "2026-04-26T21:36:08Z",
+      "playlist_index": null
     },
     {
       "rank": 445,
@@ -4452,7 +4896,8 @@
       "date": "2025-06-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=25vvaomiMTU",
-      "added_at": "2026-04-26T21:36:08Z"
+      "added_at": "2026-04-26T21:36:08Z",
+      "playlist_index": null
     },
     {
       "rank": 446,
@@ -4462,7 +4907,8 @@
       "date": "2025-04-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=9miPXIFpnuU",
-      "added_at": "2027-01-01T11:24:54Z"
+      "added_at": "2027-01-01T11:24:54Z",
+      "playlist_index": 7
     },
     {
       "rank": 447,
@@ -4472,7 +4918,8 @@
       "date": "2023-11-27",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=5Q-rC3wQeUI",
-      "added_at": "2027-01-01T11:26:06Z"
+      "added_at": "2027-01-01T11:26:06Z",
+      "playlist_index": 18
     },
     {
       "rank": 448,
@@ -4482,7 +4929,8 @@
       "date": "2023-07-14",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=Q9smJJTnba8",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 449,
@@ -4492,7 +4940,8 @@
       "date": "2023-02-15",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=TvyhXBqQ4Io",
-      "added_at": "2027-01-01T11:26:48Z"
+      "added_at": "2027-01-01T11:26:48Z",
+      "playlist_index": 50
     },
     {
       "rank": 450,
@@ -4502,7 +4951,8 @@
       "date": "2022-11-04",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=vPzSH9OpK9Y",
-      "added_at": "2027-01-01T11:27:50Z"
+      "added_at": "2027-01-01T11:27:50Z",
+      "playlist_index": 33
     },
     {
       "rank": 451,
@@ -4512,7 +4962,8 @@
       "date": "2022-09-07",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=715SYXWVqkw",
-      "added_at": "2026-04-27T00:00:00Z"
+      "added_at": "2026-04-27T00:00:00Z",
+      "playlist_index": null
     },
     {
       "rank": 452,
@@ -4522,7 +4973,8 @@
       "date": "2022-07-13",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=pUqYh8oBsrU",
-      "added_at": "2027-01-01T11:31:22Z"
+      "added_at": "2027-01-01T11:31:22Z",
+      "playlist_index": 26
     },
     {
       "rank": 453,
@@ -4532,7 +4984,8 @@
       "date": "2019-02-02",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=FiC32FEvwZE",
-      "added_at": "2027-01-01T11:28:23Z"
+      "added_at": "2027-01-01T11:28:23Z",
+      "playlist_index": 55
     }
   ]
 }

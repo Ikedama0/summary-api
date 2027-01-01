@@ -134,7 +134,7 @@
 <body>
   <header>
     <h1>要約リーダー</h1>
-    <div class="version">v2027-01-01 20:34 speech controls / copy</div>
+    <div class="version">v2027-01-01 20:45 speech controls / copy</div>
     <label class="sort-control" for="sortOrder">並び順
       <select id="sortOrder">
         <option value="date">公開日順</option>
@@ -304,7 +304,7 @@
     function renderSortedList() {
       const items = [...allItems];
       if (sortOrder === "added") {
-        items.sort((a, b) => String(b.added_at || "").localeCompare(String(a.added_at || "")));
+        items.sort((a, b) => Number(a.playlist_index ?? -1) - Number(b.playlist_index ?? -1));
       }
       items.forEach((item, index) => { item.rank = index + 1; });
       renderList(items);
