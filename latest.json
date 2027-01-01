@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:45:11",
+  "generated_at": "2027-01-01T22:10:10",
   "total_count": 453,
   "count": 453,
   "limit": 500,
@@ -17,6 +17,17 @@
     },
     {
       "rank": 2,
+      "id": "2bbf615d962bbe40",
+      "type": "youtube-summary",
+      "title": "【天才】スマホだと長文が読めない人へ→AIとKindleの意外な組み合わせがこちら…",
+      "date": "2026-12-29",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=lQyMkP03RgA",
+      "added_at": "2027-01-01T10:47:32Z",
+      "playlist_index": 4
+    },
+    {
+      "rank": 3,
       "id": "1ab9584c97438134",
       "type": "youtube-summary",
       "title": "【天才】DJIの小型マイク、開発者がまさかの「AIのリモコン」にしてしまう→「まさに求めてたもの」",
@@ -25,17 +36,6 @@
       "url": "https://www.youtube.com/watch?v=odEXcAF0Ajo",
       "added_at": "2027-01-01T10:47:55Z",
       "playlist_index": 2
-    },
-    {
-      "rank": 3,
-      "id": "c051158ce69d0dca",
-      "type": "youtube-summary",
-      "title": "【天才】スマホだと長文が読めない人へ→AIとKindleの意外な組み合わせがこちら…",
-      "date": "2026-12-29",
-      "playlist": "要約",
-      "url": "https://www.youtube.com/watch?v=lQyMkP03RgA",
-      "added_at": "2027-01-01T10:47:32Z",
-      "playlist_index": 4
     },
     {
       "rank": 4,
