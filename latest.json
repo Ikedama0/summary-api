@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:31:35",
-  "total_count": 287,
+  "generated_at": "2027-01-01T20:33:34",
+  "total_count": 453,
   "count": 50,
   "limit": 50,
   "items": [
@@ -116,6 +116,36 @@
     },
     {
       "rank": 12,
+      "id": "2a8dc1708af89781",
+      "type": "youtube-summary",
+      "title": "【4000のＭ-1準決勝】ダウ90000900000000#250",
+      "date": "2026-12-05",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=a5dx2_6I1Fc",
+      "added_at": "2027-01-01T10:54:57Z"
+    },
+    {
+      "rank": 13,
+      "id": "7a5af49260db81e5",
+      "type": "youtube-summary",
+      "title": "【4時間寝ると目覚める人】このケアをするだけで夜間頻尿、中途覚醒を解消する内臓マッサージ！自律神経が整って朝までぐっすり爆睡確定！",
+      "date": "2026-12-05",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=1OfZIMscjjs",
+      "added_at": "2027-01-01T10:55:24Z"
+    },
+    {
+      "rank": 14,
+      "id": "f048d176d86c5341",
+      "type": "youtube-summary",
+      "title": "【ゴール設定が9割】なぜ目標を立てても達成できないのか？科学的に正しい目標設定の3つのポイント",
+      "date": "2026-12-04",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=rv1Usoi07vU",
+      "added_at": "2027-01-01T10:56:21Z"
+    },
+    {
+      "rank": 15,
       "id": "b84c53af20fe3939",
       "type": "youtube-summary",
       "title": "【GPTやめて】AIガチ勢は「喋るだけ」で全ての仕事が終わる時代に。初心者向けにガチ勢基礎を全部まとめた",
@@ -125,7 +155,7 @@
       "added_at": "2026-12-05T13:10:45.622118+00:00"
     },
     {
-      "rank": 13,
+      "rank": 16,
       "id": "d3233fc999ad0fc4",
       "type": "youtube-summary",
       "title": "すべてを変えた8ページ｜Attention Is All You Need 完全解説",
@@ -135,7 +165,7 @@
       "added_at": "2026-12-10T22:10:31.423276+00:00"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "id": "fd5f016e487aa48d",
       "type": "youtube-summary",
       "title": "「まず自動化しろ」は大間違い  イーロン・マスクが何度も失敗して気づいたこと",
@@ -145,7 +175,17 @@
       "added_at": "2026-12-01T13:10:41.392937+00:00"
     },
     {
-      "rank": 15,
+      "rank": 18,
+      "id": "56c30a5acc292ee5",
+      "type": "youtube-summary",
+      "title": "【ChatGPTに聞いただけ】「アプリってどう作るの?」から合計90億円",
+      "date": "2026-11-27",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=Llr4SVd7VdA",
+      "added_at": "2027-01-01T10:57:07Z"
+    },
+    {
+      "rank": 19,
       "id": "3a75fffc5ba9fac6",
       "type": "youtube-summary",
       "title": "【2ヶ月使った結果】破格なのに実務で役立つJevの超基礎から活用術を教えます",
@@ -155,7 +195,7 @@
       "added_at": "2026-11-27T13:10:52.585774+00:00"
     },
     {
-      "rank": 16,
+      "rank": 20,
       "id": "3fa6729b42a9cb10",
       "type": "youtube-summary",
       "title": "【Claudeで会社用パワポ作成】小声で指示して、報告書まで作れる？｜Typeless × Soundcore Work",
@@ -165,7 +205,7 @@
       "added_at": "2026-11-28T13:10:40.364170+00:00"
     },
     {
-      "rank": 17,
+      "rank": 21,
       "id": "fcfd6c7458f5665e",
       "type": "youtube-summary",
       "title": "【Copilot】対面商談はスマホで完結！議事録作成のためのメモを取らなくてよくなる方法",
@@ -175,7 +215,7 @@
       "added_at": "2026-11-25T22:10:34.904559+00:00"
     },
     {
-      "rank": 18,
+      "rank": 22,
       "id": "4f07e2b225043735",
       "type": "youtube-summary",
       "title": "【今年AIで何作った？】アイディア脳の二人がバイブコーディング作成のサービスを紹介！野田クリスタルと語るAI時代のゲーム開発革命【けんすう×野田クリスタル】",
@@ -185,7 +225,7 @@
       "added_at": "2026-11-26T22:10:44.437318+00:00"
     },
     {
-      "rank": 19,
+      "rank": 23,
       "id": "3439d226b4fdd68b",
       "type": "youtube-summary",
       "title": "【保存版】地味だけどコレ全部やったら「マジで勝てる」AI副業術をまとめたので大公開します",
@@ -195,7 +235,7 @@
       "added_at": "2026-11-25T22:11:19.423304+00:00"
     },
     {
-      "rank": 20,
+      "rank": 24,
       "id": "983c0006990b99b2",
       "type": "youtube-summary",
       "title": "【検証】Googleの新AIがClaudeを超えた！？使ってみたらこんなに凄かった【Gemini 4 Neon】",
@@ -205,7 +245,7 @@
       "added_at": "2026-11-23T22:10:55.940634+00:00"
     },
     {
-      "rank": 21,
+      "rank": 25,
       "id": "e2efe2d077c25d36",
       "type": "youtube-summary",
       "title": "【速報】Geminiが超進化！Astra6.2も出たし課金オススメ最強AIはどこか体験ベースで教えるで！",
@@ -215,7 +255,27 @@
       "added_at": "2026-11-23T13:11:06.617143+00:00"
     },
     {
-      "rank": 22,
+      "rank": 26,
+      "id": "4bc649d99475fa65",
+      "type": "youtube-summary",
+      "title": "【成果37倍】努力が楽しくなる”究極のシステム”の作り方 | ジェームズ・クリアー",
+      "date": "2026-11-17",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=5tIuVMVg9Tg",
+      "added_at": "2027-01-01T10:57:46Z"
+    },
+    {
+      "rank": 27,
+      "id": "30bbb5eb55975078",
+      "type": "youtube-summary",
+      "title": "たった10分で疲れが0に！ビックリする裏ワザが書いてある本『脳を休めればすべてがうまく回り出す』",
+      "date": "2026-11-03",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=0VmJWrD8hj0",
+      "added_at": "2027-01-01T10:58:23Z"
+    },
+    {
+      "rank": 28,
       "id": "c8653d38aa5ac049",
       "type": "youtube-summary",
       "title": "【人材大量解雇】中国AIウラ事情に精通する男からタレコミ。今中国で起こる&quot;リアル&quot;な格差とは？",
@@ -225,7 +285,7 @@
       "added_at": "2026-11-03T13:12:19.310460+00:00"
     },
     {
-      "rank": 23,
+      "rank": 29,
       "id": "2a423aa5d3129306",
       "type": "youtube-summary",
       "title": "【調査メモ】CloudflareとEmDash、私ならここを使う〜実装前に5つの使い道を図解で整理〜、の動画です。",
@@ -235,7 +295,7 @@
       "added_at": "2026-11-08T13:10:57.833531+00:00"
     },
     {
-      "rank": 24,
+      "rank": 30,
       "id": "2129d462d08dfb4f",
       "type": "youtube-summary",
       "title": "【リアルを公開】ガチ勢の環境をパクりたい！抜き打ちでパソコンの中を公開してもらった",
@@ -245,7 +305,7 @@
       "added_at": "2026-10-31T22:12:00.497553+00:00"
     },
     {
-      "rank": 25,
+      "rank": 31,
       "id": "6ef87d5dbe1f6a50",
       "type": "youtube-summary",
       "title": "【完全入門】CloudflareがAI時代の”最強インフラ”です。個人開発するなら絶対に使うべき理由を解説",
@@ -255,7 +315,7 @@
       "added_at": "2026-11-08T13:11:33.314721+00:00"
     },
     {
-      "rank": 26,
+      "rank": 32,
       "id": "98db27fa46ff39d2",
       "type": "youtube-summary",
       "title": "【簡単にわかる】エンジニアぽくて苦手な人も多いGitHub、AI時代に全員必須ツールなので解説する",
@@ -265,8 +325,8 @@
       "added_at": "2026-10-27T13:12:13.591069+00:00"
     },
     {
-      "rank": 27,
-      "id": "0565b7077e5aa23d",
+      "rank": 33,
+      "id": "4b37a642b010df95",
       "type": "youtube-summary",
       "title": "#84【ダウ蓮見×朝井リョウ】追うんじゃなくて置いとく",
       "date": "2026-10-26",
@@ -275,8 +335,8 @@
       "added_at": "2027-01-01T10:59:27Z"
     },
     {
-      "rank": 28,
-      "id": "c017049f1fa0c546",
+      "rank": 34,
+      "id": "af2a1ed5baab185c",
       "type": "youtube-summary",
       "title": "【キングオブコント決勝とＭ-1グランプリ2回戦】ダウ90000900000000#245",
       "date": "2026-10-24",
@@ -285,8 +345,18 @@
       "added_at": "2027-01-01T11:00:13Z"
     },
     {
-      "rank": 29,
-      "id": "3538526d712620b8",
+      "rank": 35,
+      "id": "030af4ba9d1e7355",
+      "type": "youtube-summary",
+      "title": "井上尚弥、ファンからの質問にちょっぴり困惑！？「今後の戦いに響いてきちゃう」ひとりひとりに向き合いしっかり回答",
+      "date": "2026-10-22",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=t-PtBrSF4QQ",
+      "added_at": "2027-01-01T11:01:25Z"
+    },
+    {
+      "rank": 36,
+      "id": "2b16655472a7ed03",
       "type": "youtube-summary",
       "title": "ADHDが劇的に楽になったAIエージェント活用術TOP5",
       "date": "2026-10-22",
@@ -295,7 +365,7 @@
       "added_at": "2027-01-01T11:00:58Z"
     },
     {
-      "rank": 30,
+      "rank": 37,
       "id": "fbcfb1715ab31962",
       "type": "youtube-summary",
       "title": "【超速報】PHPの脆弱性 何が起こった？どう対応する？ネット歴史上ガチの大惨事が起こっている",
@@ -305,8 +375,8 @@
       "added_at": "2026-10-25T13:12:20.692047+00:00"
     },
     {
-      "rank": 31,
-      "id": "47cde0c4e7898ec3",
+      "rank": 38,
+      "id": "08664674df4bb473",
       "type": "youtube-summary",
       "title": "【衝撃】たった1分！死ぬほど記憶力が戻る脳トレで認知症を遠ざける【受講生30万人の記憶術講師が解説】",
       "date": "2026-10-18",
@@ -315,17 +385,17 @@
       "added_at": "2027-01-01T11:02:02Z"
     },
     {
-      "rank": 32,
-      "id": "5060ba61155cce9a",
+      "rank": 39,
+      "id": "81e0ecca256d6201",
       "type": "youtube-summary",
-      "title": "【FXで月＋100万円】億トレーダーの「勝てる」パターンを解説！",
+      "title": "【FX】取引判断に用いるチャートパターンの解説",
       "date": "2026-10-16",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=sbwV3ZlAaHk",
       "added_at": "2027-01-01T11:02:39Z"
     },
     {
-      "rank": 33,
+      "rank": 40,
       "id": "51235b2f7b213dc8",
       "type": "youtube-summary",
       "title": "【無限に進化する】仕事を自動で片付けるAI社員はどうやって作るのか？",
@@ -335,8 +405,8 @@
       "added_at": "2026-10-13T13:12:24.630956+00:00"
     },
     {
-      "rank": 34,
-      "id": "cf575513a8a875bd",
+      "rank": 41,
+      "id": "7a4e98865b88b13d",
       "type": "youtube-summary",
       "title": "【来ます】この呼吸するだけ。驚くほど思ったように人生は変わる｜潜在意識と引き寄せの法則",
       "date": "2026-10-10",
@@ -345,8 +415,38 @@
       "added_at": "2027-01-01T11:03:16Z"
     },
     {
-      "rank": 35,
-      "id": "11348b971f68e849",
+      "rank": 42,
+      "id": "1f21e7d5903a8a13",
+      "type": "youtube-summary",
+      "title": "コードが書けない40歳がAIに起業を丸投げした結果｜109日後、会社を辞めた",
+      "date": "2026-10-05",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=L-joZaLC5RI",
+      "added_at": "2027-01-01T11:04:01Z"
+    },
+    {
+      "rank": 43,
+      "id": "a4a5a1d8f4388d0d",
+      "type": "youtube-summary",
+      "title": "【脳を切り替える方法】1日10分、壁を見るだけで人生が変わり始める",
+      "date": "2026-09-23",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=JjKQjOGB6aw",
+      "added_at": "2027-01-01T11:04:38Z"
+    },
+    {
+      "rank": 44,
+      "id": "d217aafacd051f2f",
+      "type": "youtube-summary",
+      "title": "忙しい人必見！エアフライヤーで完結する「ベジストック」の作り方",
+      "date": "2026-09-14",
+      "playlist": "要約",
+      "url": "https://www.youtube.com/watch?v=Nb7AVP6V8SY",
+      "added_at": "2027-01-01T11:05:10Z"
+    },
+    {
+      "rank": 45,
+      "id": "aef4281db74b1666",
       "type": "youtube-summary",
       "title": "【独自考察】３連覇へ首位独走のソフトバンク!! データ野球だけじゃない本当の強さとは!?  解体慎書についに稀代のスラッガーが登場!!",
       "date": "2026-09-11",
@@ -355,8 +455,8 @@
       "added_at": "2027-01-01T11:05:45Z"
     },
     {
-      "rank": 36,
-      "id": "d8a90386cc9b53ec",
+      "rank": 46,
+      "id": "efe68c4738aac21f",
       "type": "youtube-summary",
       "title": "【キングオブコント2026決勝進出】ダウ90000900000000#239",
       "date": "2026-09-10",
@@ -365,8 +465,8 @@
       "added_at": "2027-01-01T11:06:41Z"
     },
     {
-      "rank": 37,
-      "id": "83a7f49835ffe86c",
+      "rank": 47,
+      "id": "9baf2cbf122a3d95",
       "type": "youtube-summary",
       "title": "【パリーグ上位争い】ソフトバンク本当の強さは&quot;裏の部分&quot;⁉︎西武栗山選手の引退についても語ります‼︎",
       "date": "2026-09-09",
@@ -375,8 +475,8 @@
       "added_at": "2027-01-01T11:30:06Z"
     },
     {
-      "rank": 38,
-      "id": "e045bbcee92eb52f",
+      "rank": 48,
+      "id": "c01597a1df65760d",
       "type": "youtube-summary",
       "title": "🔥井上尚弥、引退に関して意外な発言【2026/9/10ボクシングニュース】",
       "date": "2026-09-09",
@@ -385,8 +485,8 @@
       "added_at": "2027-01-01T11:29:15Z"
     },
     {
-      "rank": 39,
-      "id": "546705601a61d404",
+      "rank": 49,
+      "id": "23993a3a9ec40fd3",
       "type": "youtube-summary",
       "title": "「連勝してたよね…」栗原陵矢選手と8月を振り返る！常勝軍団ならではのエピソードとは？意識し合うタイトル争いに新たな展開も…",
       "date": "2026-09-07",
@@ -395,114 +495,14 @@
       "added_at": "2027-01-01T11:07:55Z"
     },
     {
-      "rank": 40,
-      "id": "4b3836dd48fdfcb9",
+      "rank": 50,
+      "id": "4751e2fe5aea4c9f",
       "type": "youtube-summary",
       "title": "🔥井上尚弥ついにエスピノサについて言及🥊【2026/9/8ボクシングニュース】",
       "date": "2026-09-07",
       "playlist": "要約",
       "url": "https://www.youtube.com/watch?v=0LFJxFwVGgk",
       "added_at": "2027-01-01T11:30:47Z"
-    },
-    {
-      "rank": 41,
-      "id": "1ad3cdb562dc9543",
-      "type": "youtube-summary",
-      "title": "【閲覧注意】この世界は自作自演!?これが腑に落ちると現実の方から勝手に変わる【潜在意識の仕組み超解説】",
-      "date": "2026-09-06",
-      "playlist": "要約",
-      "url": "https://www.youtube.com/watch?v=FZZgFMbcUSA",
-      "added_at": "2027-01-01T11:08:41Z"
-    },
-    {
-      "rank": 42,
-      "id": "13ac251123e6d8cd",
-      "type": "youtube-summary",
-      "title": "【海外で３億回再生】たった１日で人生が変わるワークとは【行動科学】",
-      "date": "2026-09-03",
-      "playlist": "要約",
-      "url": "https://www.youtube.com/watch?v=45UR5uTukOU",
-      "added_at": "2027-01-01T11:11:27Z"
-    },
-    {
-      "rank": 43,
-      "id": "1485e775b1ffafec",
-      "type": "ai-news",
-      "title": "日本手話アバターの物理補正結果を確認可能にする診断インタフェースの試作 | Jxiv, JSTプレプリントサーバ",
-      "date": "2026-08-16",
-      "playlist": "",
-      "url": "https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/5962",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 44,
-      "id": "af827db70e7a3588",
-      "type": "ai-news",
-      "title": "ニッチで伝わりづらい話なんだけど（お前いつもそうやんけ、というツッコミは受け入れますが）",
-      "date": "2026-08-16",
-      "playlist": "",
-      "url": "https://x.com/usutaku_channel/status/2088144901456507116?s=20",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 45,
-      "id": "4ce37e00839d512b",
-      "type": "ai-news",
-      "title": "わかる。やってます！",
-      "date": "2026-08-16",
-      "playlist": "",
-      "url": "https://x.com/keitowebai/status/2088148519609917861?s=20",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 46,
-      "id": "cbd24938ea8b456f",
-      "type": "ai-news",
-      "title": "“受身の勉強”を卒業してワクワクしながら学ぶには？ペンとノートではじめる「KWLチャート」 | ライフハッカー・ジャパン",
-      "date": "2026-08-16",
-      "playlist": "",
-      "url": "https://www.lifehacker.jp/article/2608-kwl-study-method-yir/",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 47,
-      "id": "cc829526489684d2",
-      "type": "youtube-summary",
-      "title": "【意外な事実】稼ぐ人が愛用するAIは懐かしい「あのAI」だった。実際どう使うのかも詳しく教える",
-      "date": "2026-08-14",
-      "playlist": "AI",
-      "url": "https://www.youtube.com/watch?v=H9WxW-FPym4",
-      "added_at": "2026-08-15T13:12:26Z"
-    },
-    {
-      "rank": 48,
-      "id": "4f204d02d2a4eaa8",
-      "type": "ai-news",
-      "title": "大家玩 Codex，一定记得先把 GitHub 插件接上，真的能省好多Token",
-      "date": "2026-08-14",
-      "playlist": "",
-      "url": "https://x.com/NoraX2026/status/2087720606888497517",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 49,
-      "id": "c87404dec36b66a9",
-      "type": "ai-news",
-      "title": "Xユーザーの噛みくだくんさん: 「 Claude×Obsidian繋いで2ヶ月後、AIは本人より本人の考えを分かるようになってました」 / X",
-      "date": "2026-08-14",
-      "playlist": "",
-      "url": "https://x.com/kamikudaku_wani/status/2087841637825221059",
-      "added_at": "2026-11-01T22:08:32"
-    },
-    {
-      "rank": 50,
-      "id": "2e047bf09f04041a",
-      "type": "ai-news",
-      "title": "ChatGPT can now remember your activity across the apps and websites on your computer.",
-      "date": "2026-08-14",
-      "playlist": "",
-      "url": "https://x.com/OpenAI/status/2087996496088297746",
-      "added_at": "2026-11-01T22:08:32"
     }
   ]
 }
